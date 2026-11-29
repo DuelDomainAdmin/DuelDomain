@@ -176,7 +176,7 @@
 
         <div class="flex flex-row justify-between items-center mt-5">
 
-            <div class="flex flex-row gap-2 items-center">
+            <div class="flex flex-row gap-2 items-center flex-warp">
 
                 <div>
                   <button title="Create Match" class="btn-primary_grd-one rounded-md text-xs px-4 py-2 flex flex-row items-center gap-2">
@@ -185,7 +185,7 @@
 
                 </button>
                 </div>
-                <div><a class="text-xs p-0 m-0" href="Matches/Waiting">In-Waiting<i class="fa-solid fa-clock p-0 m-0"></i> </a></div>
+                <div ><a class="text-xs flex items-center gap-1 " href="Matches/Waiting"> <span>Open Matches</span> <i class="ph ph-lock-simple-open  text-discord  text-xs"></i> </a></div>
 
             </div>
 
@@ -217,12 +217,11 @@
         </div>
 
         <div class="mt-5 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-4 w-full mb-30 md:mb-0">
-        <MatchCard link={'../'} image={dash_cod} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'George'} player_two_avatar={'https://api.dicebear.com/9.x/adventurer/svg?seed=George'} reward={'500'} time={'03:22'}/>
-        <MatchCard link={'../'} image={dash_football} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'James'} player_two_avatar={'https://api.dicebear.com/9.x/adventurer/svg?seed=Jack'} reward={'500'} time={'03:22'}/>
-        <MatchCard link={'../'} image={dash_mk} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'James'} player_two_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} reward={'500'} time={'03:22'}/>
-        <MatchCard link={'../'} image={dash_ff} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'James'} player_two_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} reward={'500'} time={'03:22'}/>
+        <MatchCard game="Call of Duty" link={'../'} image={dash_cod} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'George'} player_two_avatar={'https://api.dicebear.com/9.x/adventurer/svg?seed=George'} reward={'500'} time={'03:22'}/>
+        <MatchCard game="E-Football" link={'../'} image={dash_football} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'James'} player_two_avatar={'https://api.dicebear.com/9.x/adventurer/svg?seed=Jack'} reward={'500'} time={'03:22'}/>
+        <MatchCard game="MortalKombat" link={'../'} image={dash_mk} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'James'} player_two_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} reward={'500'} time={'03:22'}/>
+        <MatchCard game="Free Fire" link={'../'} image={dash_ff} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'James'} player_two_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} reward={'500'} time={'03:22'}/>
 
-        
 
          
 

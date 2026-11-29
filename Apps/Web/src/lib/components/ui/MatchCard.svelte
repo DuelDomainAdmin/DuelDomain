@@ -1,7 +1,7 @@
 
 <script lang="ts">
    export let link:string;
-//    export let game:string;
+   export let game:string;
    export let image:string;
    export let player_one_name:string;
    export let player_one_avatar:string;
@@ -11,7 +11,7 @@
    export let reward :string;
 </script>
 
-<div>
+<a href={link} title={game} >
 
   
  <div class="text-xs text-discord mb-2">
@@ -19,14 +19,10 @@
              Live.{time}
   </div>
 
-<div class="p-2 match-card rounded-md"  style="background-image: url('{image}');">
+<div title={game} class="p-2 match-card rounded-md"  style="background-image: url('{image}');">
 
           <div class="mt-2 flex flex-row items-center justify-between">
-<!-- 
-            <div class="bg-white/10 backdrop-blur-md rounded-full px-3 py-1 text-xs text-green flex flex-row items-center gap-1">
-             <i class="fa-solid fa-burst"></i>
-             Live.{time}
-          </div> -->
+
 
           <div>
 
@@ -61,12 +57,12 @@
             </div>
 
             <div>
-                <!-- <a class="bg-white text-black text-xs rounded-md px-3 py-1 flex flex-row items-center gap-1" href="{link}"><i class="fa-solid fa-eye text-xs"></i> Spectate</a> -->
+               
             </div>
 
           </div>
 
 
 </div>
-</div>
+</a>
 

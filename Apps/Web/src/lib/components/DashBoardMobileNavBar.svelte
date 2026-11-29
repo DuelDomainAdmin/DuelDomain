@@ -1,6 +1,6 @@
 <script lang="ts">
     import DashBoardMobileNavItem from "./ui/DashBoardMobileNavItem.svelte";
-    import NavMore from "./NavMore.svelte";
+    import NavMoreMobile from "./NavMoreMobile.svelte";
 
     export let active: string | number = 'Home';
 
@@ -37,7 +37,7 @@
                     </a>
                 </div>
             {:else if item.slot === 'more'}
-                <NavMore />
+                <NavMoreMobile />
             {:else}
                 <DashBoardMobileNavItem
                     active={isActive(item, i)}
