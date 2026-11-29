@@ -148,6 +148,15 @@ async function signOut() {
 					
 				</a>
 
+				<a title="link" href="../" class="flex items-center gap-1 mt-3 text-xs">
+				     
+				    <i class="ph ph-discord-logo text-discord"></i>
+					<span>Discord</span>
+					
+				
+					
+				</a>
+
 			</div>
 		</Drawer.Header>
 		<Drawer.Footer class="">

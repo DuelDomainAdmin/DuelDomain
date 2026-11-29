@@ -52,18 +52,21 @@ async function signOut() {
 		<DropdownMenu.Group>
 			<DropdownMenu.Item inset={false} class="">Support</DropdownMenu.Item>
 			<DropdownMenu.Item inset={false} class="">Tickets</DropdownMenu.Item>
+			<DropdownMenu.Item inset={false} class="">Discord
+				<DropdownMenu.Shortcut class=""><i class="ph ph-discord-logo py-1 text-discord"></i></DropdownMenu.Shortcut>
+			</DropdownMenu.Item>
 		</DropdownMenu.Group>
 		<DropdownMenu.Separator class="" />
 		<DropdownMenu.Group>
 			{#if user.id}
 				<DropdownMenu.Item inset={false} class="" onSelect={signOut}>
 					Log out
-					<DropdownMenu.Shortcut class=""><i class="fa-solid fa-arrow-right-from-bracket"></i></DropdownMenu.Shortcut>
+					<DropdownMenu.Shortcut class=""><i class="fa-solid fa-arrow-right-from-bracket text-discord"></i></DropdownMenu.Shortcut>
 				</DropdownMenu.Item>
 			{:else}
 				<DropdownMenu.Item inset={false} class="" onSelect={signIn}>
 					Sign In
-					<DropdownMenu.Shortcut class=""><i class="fa-solid fa-user"></i></DropdownMenu.Shortcut>
+					<DropdownMenu.Shortcut class=""><i class="fa-solid fa-user text-discord"></i></DropdownMenu.Shortcut>
 				</DropdownMenu.Item>
 			{/if}
 		</DropdownMenu.Group>
