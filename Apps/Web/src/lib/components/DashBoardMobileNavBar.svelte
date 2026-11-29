@@ -22,6 +22,8 @@
         }
         return active.toLowerCase() === item.name.toLowerCase();
     }
+
+    
 </script>
 
 <div class="Dashboard-mobile-navbar w-full px-2 py-4 fixed bottom-0 bg-black xl:hidden">

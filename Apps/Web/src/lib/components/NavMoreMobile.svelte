@@ -6,6 +6,7 @@ import { notify } from "$lib/stores/notifyStore";
 import { user } from '$lib/features/user/me';
 import * as Drawer from "$lib/components/ui/drawer/index.js";
 import { IsMobile } from "$lib/components/hooks/is-mobile.svelte.js";
+import ProfileAvatar from "./ProfileAvatar.svelte";
 function signIn() {
 	goto(ROUTES.signIn);
 }
@@ -40,13 +41,13 @@ async function signOut() {
 			<div class="overflow-y-scroll">
 
 				<a title="link" href="../" class="flex items-center gap-1 text-xs">
-				     <i class="fa-solid fa-user"></i>
+				     <ProfileAvatar/>
 					<span>Profile</span>
 					
 				</a>
 
 
-				<hr class="bg-gray-700 mt-2"/>
+				<hr class="border-0 border-t border-gray-700/40 mt-2"/>
 
 				<a title="link" href="../" class="flex items-center gap-1 mt-2 text-xs">
 				     <i class="fa-solid fa-ranking-star"></i>
@@ -82,7 +83,7 @@ async function signOut() {
 					
 				</a>
 
-				<hr class="bg-gray-700 mt-2"/>
+				<hr class="border-0 border-t border-gray-700/40 mt-2"/>
 
 				 <a title="link" href="../" class="flex items-center gap-1 mt-2 text-xs">
 				     
@@ -104,7 +105,7 @@ async function signOut() {
 				</a>
 
 
-				<hr class="bg-gray-700 mt-2"/>
+				<hr class="border-0 border-t border-gray-700/40 mt-2"/>
 
 				 <a title="link" href="../" class="flex items-center gap-1 mt-2 text-xs">
 				     
@@ -126,7 +127,7 @@ async function signOut() {
 				</a>
 
 
-				<hr class="bg-gray-700 mt-2"/>
+				<hr class="border-0 border-t border-gray-700/40 mt-2"/>
 
 				 <a title="link" href="../" class="flex items-center gap-1 mt-2 text-xs">
 				     
