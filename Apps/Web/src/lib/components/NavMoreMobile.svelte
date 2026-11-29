@@ -46,7 +46,7 @@ async function signOut() {
 				</a>
 
 
-				<hr class="text-gray-500 mt-2"/>
+				<hr class="bg-gray-700 mt-2"/>
 
 				<a title="link" href="../" class="flex items-center gap-1 mt-2 text-xs">
 				     <i class="fa-solid fa-ranking-star"></i>
@@ -82,7 +82,7 @@ async function signOut() {
 					
 				</a>
 
-				<hr class="text-gray-500 mt-2"/>
+				<hr class="bg-gray-700 mt-2"/>
 
 				 <a title="link" href="../" class="flex items-center gap-1 mt-2 text-xs">
 				     
@@ -104,7 +104,7 @@ async function signOut() {
 				</a>
 
 
-				<hr class="text-gray-500 mt-2"/>
+				<hr class="bg-gray-700 mt-2"/>
 
 				 <a title="link" href="../" class="flex items-center gap-1 mt-2 text-xs">
 				     
@@ -126,7 +126,7 @@ async function signOut() {
 				</a>
 
 
-				<hr class="text-gray-500 mt-2"/>
+				<hr class="bg-gray-700 mt-2"/>
 
 				 <a title="link" href="../" class="flex items-center gap-1 mt-2 text-xs">
 				     
@@ -152,9 +152,9 @@ async function signOut() {
 		<Drawer.Footer class="">
 			<div>
 			{#if user.id}
-				<button class="w-full bg-white text-black px-2 py-2 rounded-md" onselect={signOut}>Log-Out</button>
+				<button class="w-full bg-white text-black px-2 py-2 rounded-md" onclick={signOut}>Log-Out</button>
 			{:else}
-			<button class="w-full bg-white text-black px-2 py-2 rounded-md" onselect={signIn}>Sign-In</button>
+			<button class="w-full bg-white text-black px-2 py-2 rounded-md" onclick={signIn}>Sign-In</button>
 				
 			{/if}
 
