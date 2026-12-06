@@ -160,13 +160,13 @@
 
           <div class="dashboard-games mt-1">
             <div class="flex flex-row gap-2 items-center">
-              <DashboardGameCard link={'../'} image={dash_cod} duel_count={'200'} category={'mmorpg'} tag_color={'text-purple'} title={'Call of Duty Mobile'}/>
-              <DashboardGameCard link={'../'} image={dash_football} duel_count={'196'} category={'mmo'} tag_color={'text-green'} title={'Efootball'}/>
+              <DashboardGameCard link={'../'} image={dash_cod} platform={'fa-solid fa-mobile'} duel_count={'200'} category={'mmorpg'} tag_color={'text-secondary'} title={'Call of Duty Mobile'}/>
+              <DashboardGameCard link={'../'} image={dash_football} platform={'fa-solid fa-display'} duel_count={'196'} category={'mmo'} tag_color={'text-green'} title={'Efootball'}/>
             </div>
 
             <div class="flex flex-row gap-2 items-center mt-5">
-              <DashboardGameCard link={'../'} image={dash_ff} duel_count={'180'} category={'mmorpg'} tag_color={'text-primary'} title={'Free Fire'}/>
-              <DashboardGameCard link={'../'} image={dash_mk} duel_count={'130'} category={'mmo'} tag_color={'text-secondary'} title={'Mortal Kombat'}/>
+              <DashboardGameCard link={'../'} image={dash_ff} platform={'fa-brands fa-playstation'} duel_count={'180'} category={'mmorpg'} tag_color={'text-secondary'} title={'Free Fire'}/>
+              <DashboardGameCard link={'../'} image={dash_mk} platform={'fa-brands fa-xbox'} duel_count={'130'} category={'mmo'} tag_color={'text-secondary'} title={'Mortal Kombat'}/>
             </div>
           </div>
 

@@ -24,7 +24,7 @@ async function signOut() {
 
  <DropdownMenu.Root>
 	<DropdownMenu.Trigger class=""><i class="fa-solid fa-ellipsis text-gray"></i></DropdownMenu.Trigger>
-	<DropdownMenu.Content class="bg-dark-bg text-white border-0" align="start" portalProps={{}}>
+	<DropdownMenu.Content class="bg-black  text-white border border-gray-700" align="start" portalProps={{}}>
 		<DropdownMenu.Group>
 			<DropdownMenu.Item inset={false} class="">
 				Profile
@@ -39,7 +39,7 @@ async function signOut() {
 				
 			</DropdownMenu.Item>
 		</DropdownMenu.Group>
-		<DropdownMenu.Separator class="" />
+		<hr class="border-0 border-t border-gray-700/40" />
 		<DropdownMenu.Group>
 			<DropdownMenu.Item inset={false} class="">
 				Terms
@@ -56,7 +56,7 @@ async function signOut() {
 				<DropdownMenu.Shortcut class=""><i class="ph ph-discord-logo py-1 text-discord"></i></DropdownMenu.Shortcut>
 			</DropdownMenu.Item>
 		</DropdownMenu.Group>
-		<DropdownMenu.Separator class="" />
+		  <hr class="border-0 border-t border-gray-700/40" />
 		<DropdownMenu.Group>
 			{#if user.id}
 				<DropdownMenu.Item inset={false} class="" onSelect={signOut}>

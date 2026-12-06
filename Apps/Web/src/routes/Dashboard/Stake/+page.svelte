@@ -41,9 +41,9 @@
 
   const games = [
     { image: dash_cod,      platform: 'fa-solid fa-mobile', duel_count: '200', category: 'mmorpg', tag_color: 'text-purple',    title: 'Call of Duty Mobile' },
-    { image: dash_football, platform: 'fa-solid fa-mobile', duel_count: '196', category: 'mmo',    tag_color: 'text-green',     title: 'Efootball'           },
-    { image: dash_ff,       platform: 'fa-solid fa-mobile', duel_count: '180', category: 'mmorpg', tag_color: 'text-primary',   title: 'Free Fire'           },
-    { image: dash_mk,       platform: 'fa-solid fa-mobile', duel_count: '130', category: 'mmo',    tag_color: 'text-secondary', title: 'Mortal Kombat'       },
+    { image: dash_football, platform: 'fa-solid fa-display', duel_count: '196', category: 'mmo',    tag_color: 'text-green',     title: 'Efootball'           },
+    { image: dash_ff,       platform: 'fa-brands fa-playstation', duel_count: '180', category: 'mmorpg', tag_color: 'text-primary',   title: 'Free Fire'           },
+    { image: dash_mk,       platform: 'fa-brands fa-xbox', duel_count: '130', category: 'mmo',    tag_color: 'text-secondary', title: 'Mortal Kombat'       },
   ];
 
   const modes = [
@@ -220,35 +220,12 @@
           </div>
 
           
-          <div class="mt-10">
-            <div class="flex flex-row items-center gap-2 mb-2">
-              <div class="bg_grd_one px-3 rounded-full flex items-center justify-center">2</div>
-              <p class="font-bold">SELECT PLATFORM</p>
-            </div>
-
-            <div class="flex flex-row gap-2 items-center flex-wrap">
-              {#each platforms as p}
-                <div
-                  role="button"
-                  tabindex="0"
-                  class="{selectable} {selectedPlatform === p.platform ? ring : ''}"
-                  on:click={() => selectedPlatform = p.platform}
-                  on:keydown={(e) => e.key === 'Enter' && (selectedPlatform = p.platform)}
-                >
-                  <DashboardPlatformSelectCard
-                    icon={p.icon}
-                    platform={p.platform}
-                    active={selectedPlatform === p.platform}
-                  />
-                </div>
-              {/each}
-            </div>
-          </div>
+         
 
        
           <div class="mt-10 mb-10">
             <div class="flex flex-row items-center gap-2 mb-5">
-              <div class="bg_grd_one px-3 rounded-full flex items-center justify-center">3</div>
+              <div class="bg_grd_one px-3 rounded-full flex items-center justify-center">2</div>
               <p class="font-bold">SELECT GAME</p>
             </div>
 

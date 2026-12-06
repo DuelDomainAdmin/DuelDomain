@@ -149,11 +149,11 @@
 
             <div class="flex flex-row flex-wrap gap-2 items-center mt-1 md:mt-2">
 
-            <DashboardPlatformSelectCard link={'../'} icon={'fa-solid fa-mobile'} platform={'Mobile'} active={true}/>
+            <!-- <DashboardPlatformSelectCard link={'../'} icon={'fa-solid fa-mobile'} platform={'Mobile'} active={true}/>
             <DashboardPlatformSelectCard link={'../'} icon={'fa-solid fa-display'} platform={'PC'} />
             <DashboardPlatformSelectCard link={'../'} icon={'fa-brands fa-playstation'} platform={'Playstation'}/>
             <DashboardPlatformSelectCard link={'../'} icon={'fa-brands fa-xbox'} platform={'Xbox'}/>
-            <DashboardPlatformSelectCard link={'../'} icon={'fa-solid fa-circle-nodes'} platform={'Cross-Platform'}/>
+            <DashboardPlatformSelectCard link={'../'} icon={'fa-solid fa-circle-nodes'} platform={'Cross-Platform'}/> -->
 
             </div>
 
@@ -161,13 +161,16 @@
 
         <div class="mt-5 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-4 w-full">
 
-            <PlatformGameCard link={'../'} image={dash_cod} platform={'fa-solid fa-mobile'} duel_count={'200'} category={'mmorpg'} tag_color={'text-purple'} title={'Call of Duty Mobile'}/>
-              <PlatformGameCard link={'../'} image={dash_football} platform={'fa-solid fa-mobile'} duel_count={'196'} category={'mmo'} tag_color={'text-green'} title={'Efootball'}/>
+            <PlatformGameCard link={'../'} image={dash_cod} platform={'fa-solid fa-mobile'} duel_count={'200'} category={'mmorpg'} tag_color={'text-secondary'} title={'Call of Duty Mobile'}/>
+              <PlatformGameCard link={'../'} image={dash_football} platform={'fa-solid fa-display'} duel_count={'196'} category={'mmo'} tag_color={'text-green'} title={'Efootball'}/>
           
 
           
-              <PlatformGameCard link={'../'} image={dash_ff} platform={'fa-solid fa-mobile'} duel_count={'180'} category={'mmorpg'} tag_color={'text-primary'} title={'Free Fire'}/>
-              <PlatformGameCard link={'../'} image={dash_mk} platform={'fa-solid fa-mobile'} duel_count={'130'} category={'mmo'} tag_color={'text-secondary'} title={'Mortal Kombat'}/>
+              <PlatformGameCard link={'../'} image={dash_ff} platform={'fa-brands fa-playstation'} duel_count={'180'} category={'mmorpg'} tag_color={'text-secondary'} title={'Free Fire'}/>
+              <PlatformGameCard link={'../'} image={dash_mk} platform={'fa-brands fa-xbox'} duel_count={'130'} category={'mmo'} tag_color={'text-secondary'} title={'Mortal Kombat'}/>
+
+                <PlatformGameCard link={'../'} image={dash_mk} platform={'fa-solid fa-circle-nodes'} duel_count={'130'} category={'mmo'} tag_color={'text-secondary'} title={'Mortal Kombat'}/>
+
 
               </div>
 

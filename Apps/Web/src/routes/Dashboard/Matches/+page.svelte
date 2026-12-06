@@ -164,11 +164,11 @@
 
             <div class="flex flex-row flex-wrap gap-2 items-center mt-1 md:mt-2">
 
-            <DashboardPlatformSelectCard link={'../'} icon={'fa-solid fa-mobile'} platform={'Mobile'} active={true}/>
+            <!-- <DashboardPlatformSelectCard link={'../'} icon={'fa-solid fa-mobile'} platform={'Mobile'} active={true}/>
             <DashboardPlatformSelectCard link={'../'} icon={'fa-solid fa-display'} platform={'PC'} />
             <DashboardPlatformSelectCard link={'../'} icon={'fa-brands fa-playstation'} platform={'Playstation'}/>
             <DashboardPlatformSelectCard link={'../'} icon={'fa-brands fa-xbox'} platform={'Xbox'}/>
-            <DashboardPlatformSelectCard link={'../'} icon={'fa-solid fa-circle-nodes'} platform={'Cross-Platform'}/>
+            <DashboardPlatformSelectCard link={'../'} icon={'fa-solid fa-circle-nodes'} platform={'Cross-Platform'}/> -->
 
             </div>
 
@@ -189,7 +189,7 @@
 
             </div>
 
-            <div>
+            <!-- <div>
 
     <Select.Root type="single" name="favoriteFruit" bind:value>
   <Select.Trigger class="border-none text-white">
@@ -212,15 +212,16 @@
   </Select.Content>
 </Select.Root>
 
-            </div>
+            </div> -->
 
         </div>
 
         <div class="mt-5 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-4 w-full mb-30 md:mb-0">
-        <MatchCard game="Call of Duty" link={'../'} image={dash_cod} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'George'} player_two_avatar={'https://api.dicebear.com/9.x/adventurer/svg?seed=George'} reward={'500'} time={'03:22'}/>
-        <MatchCard game="E-Football" link={'../'} image={dash_football} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'James'} player_two_avatar={'https://api.dicebear.com/9.x/adventurer/svg?seed=Jack'} reward={'500'} time={'03:22'}/>
-        <MatchCard game="MortalKombat" link={'../'} image={dash_mk} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'James'} player_two_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} reward={'500'} time={'03:22'}/>
-        <MatchCard game="Free Fire" link={'../'} image={dash_ff} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'James'} player_two_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} reward={'500'} time={'03:22'}/>
+        <MatchCard game="Call of Duty" link={'../'} image={dash_cod} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'George'} player_two_avatar={'https://api.dicebear.com/9.x/adventurer/svg?seed=George'} platform={'fa-solid fa-mobile'}  reward={'500'} time={'03:22'}/>
+        <MatchCard game="E-Football" link={'../'} image={dash_football} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'James'} player_two_avatar={'https://api.dicebear.com/9.x/adventurer/svg?seed=Jack'} platform={'fa-solid fa-display'} reward={'500'} time={'03:22'}/>
+        <MatchCard game="MortalKombat" link={'../'} image={dash_mk} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'James'} player_two_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} platform={'fa-brands fa-xbox'} reward={'500'} time={'03:22'}/>
+        <MatchCard game="Free Fire" link={'../'} image={dash_ff} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'James'} player_two_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} platform={'fa-brands fa-playstation'} reward={'500'} time={'03:22'}/>
+         <MatchCard game="Free Fire" link={'../'} image={dash_ff} player_one_name={'Enigma'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_name={'James'} player_two_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} platform={'fa-solid fa-circle-nodes'} reward={'500'} time={'03:22'}/>
 
 
          

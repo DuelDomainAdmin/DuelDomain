@@ -1,5 +1,6 @@
 <script lang="ts">
  import { user } from '$lib/features/user/me';
+ import { ROUTES } from '$lib/config/routes';
 
 </script>
 
@@ -24,7 +25,7 @@
 
                    <div class="flex flex-row gap-4 items-center mt-2">
 
-                    <button class="text-primary btn-white rounded-md px-4 py-1 font-bold">Stake</button>
+                    <a title="stake" href="{ROUTES.stake}" class="text-primary btn-white rounded-md px-4 py-1 font-bold" >Stake</a>
                     <button class="font-bold bg-white/10 backdrop-blur-md px-4 py-1 rounded-md">Claim</button>
 
                    </div>

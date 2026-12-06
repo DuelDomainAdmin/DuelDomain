@@ -8,6 +8,7 @@
    export let player_two_name:string;
    export let player_two_avatar:string;
    export let time:string;
+   export let platform:string;
    export let reward :string;
 </script>
 
@@ -23,18 +24,19 @@
 
           <div class="mt-2 flex flex-row items-center justify-between">
 
+           <div class="text-xs text-charcoal-white">
+          <i class={platform}></i>
+         </div>
 
-          <div>
-
-
-
+         
             <div class="text-white bg-white/10 backdrop-blur-md  rounded-full text-xs px-3 py-1">
 
                 ${reward}Duel
 
             </div>
 
-          </div>
+
+        
 
           </div>
 
