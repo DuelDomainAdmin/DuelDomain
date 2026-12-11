@@ -19,4 +19,6 @@ export const ROUTES = {
     addDuels: '/Dashboard/Add-Duels',
     stake: '/Dashboard/Stake',
     matches: '/Dashboard/Matches',
+    privateprofile:'/Dashboard/Profile',
+    publicprofile:'/Profile',
 } as const;

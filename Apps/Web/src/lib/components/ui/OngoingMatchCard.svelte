@@ -37,7 +37,7 @@
         </div>
 
          <div class="flex">
-          <a href="{match_link}" class="bg-white/10 backdrop-blur-md text-secondary rounded-sm px-2 py-2 text-xs w-full mt-1 text-center">Spectate</a>
+          <a href="{match_link}" class="bg-secondary text-white rounded-md px-2 py-2 text-xs w-full mt-1 text-center">Spectate</a>
         </div>
   </div>
  

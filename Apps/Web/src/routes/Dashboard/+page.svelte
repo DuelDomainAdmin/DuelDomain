@@ -1,7 +1,6 @@
 <script lang="ts">
   import logo from '$lib/assets/logo.png';
   import DashBoardSideBar from '$lib/components/DashBoardSideBar.svelte';
-  import DashboardNavItem from '$lib/components/ui/DashboardNavItem.svelte';
   import DashboardCard from '$lib/components/DashboardCard.svelte';
   import dash_cod from "$lib/assets/dash_cod.jpg"
   import dash_football from "$lib/assets/dash_football.jpg"
@@ -11,7 +10,6 @@
   import OngoingMatchCard from '$lib/components/ui/OngoingMatchCard.svelte';
   import DashBoardReward from '$lib/components/ui/DashBoardReward.svelte';
   import DashBoardMobileNavBar from '$lib/components/DashBoardMobileNavBar.svelte';
-  import DashBoardMobileNavItem from '$lib/components/ui/DashBoardMobileNavItem.svelte';
   import DashboardSideBarFooter from '$lib/components/DashboardSideBarFooter.svelte';
   import { ROUTES } from '$lib/config/routes';
   import { user } from '$lib/features/user/me';
@@ -55,7 +53,7 @@
           <p class="font-bold text-xs">0 $DUEL</p>
         </div>
         <div>
-                   {#if user.id}
+    {#if user.id}
     <a
         href={ROUTES.addDuels}
         class="btn-secondary rounded-full text-xs px-2 py-2 flex flex-row items-center gap-1"

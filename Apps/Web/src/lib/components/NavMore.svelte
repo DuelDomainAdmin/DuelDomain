@@ -27,7 +27,7 @@ async function signOut() {
 	<DropdownMenu.Content class="bg-black  text-white border border-gray-700" align="start" portalProps={{}}>
 		<DropdownMenu.Group>
 			<DropdownMenu.Item inset={false} class="">
-				Profile
+				<a href={ROUTES.privateprofile}>profile</a>
 				
 			</DropdownMenu.Item>
 			<DropdownMenu.Item inset={false} class="">

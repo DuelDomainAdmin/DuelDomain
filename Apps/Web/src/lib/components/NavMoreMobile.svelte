@@ -40,7 +40,7 @@ async function signOut() {
 		<Drawer.Header class="">
 			<div class="overflow-y-scroll">
 
-				<a title="link" href="../" class="flex items-center gap-1 text-xs">
+				<a title="link" href={ROUTES.privateprofile} class="flex items-center gap-1 text-xs">
 				     <ProfileAvatar/>
 					<span>Profile</span>
 					
