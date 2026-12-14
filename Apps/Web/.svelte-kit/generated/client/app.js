@@ -1,3 +1,5 @@
+import * as universal_hooks from '../../../src/hooks.ts';
+
 export { matchers } from './matchers.js';
 
 export const nodes = [
@@ -23,40 +25,43 @@ export const nodes = [
 	() => import('./nodes/19'),
 	() => import('./nodes/20'),
 	() => import('./nodes/21'),
-	() => import('./nodes/22')
+	() => import('./nodes/22'),
+	() => import('./nodes/23'),
+	() => import('./nodes/24')
 ];
 
-export const server_loads = [];
+export const server_loads = [0,2];
 
 export const dictionary = {
-		"/": [2],
-		"/About": [3],
-		"/Blank": [4],
-		"/Challenges": [5],
-		"/Community": [6],
-		"/Contact": [7],
-		"/Dashboard": [8],
-		"/Dashboard/Add-Duels": [9],
-		"/Dashboard/Games": [10],
-		"/Dashboard/Matches": [11],
-		"/Dashboard/Stake": [12],
-		"/Forgot-Password": [13],
-		"/Games": [14],
-		"/Home": [15],
-		"/Rankings": [16],
-		"/Rewards": [17],
-		"/Select-Avatar": [18],
-		"/Sign-In": [19],
-		"/Sign-Up": [20],
-		"/Tournaments": [21],
-		"/Welcome": [22]
+		"/": [3],
+		"/Admin/Dashboard": [4,[2]],
+		"/Admin/Dashboard/Operations/Games/Add": [~5,[2]],
+		"/Admin/Dashboard/Operations/Games/Delete": [~6,[2]],
+		"/Admin/Dashboard/Operations/Games/Update": [~7,[2]],
+		"/Admin/Dashboard/Operations/Games/Update/Game/[gameId]": [~8,[2]],
+		"/Admin/Sign-In": [~9],
+		"/Blank": [10],
+		"/Change-Password": [~11],
+		"/Dashboard": [12],
+		"/Dashboard/Add-Duels": [13],
+		"/Dashboard/Games": [14],
+		"/Dashboard/Matches": [15],
+		"/Dashboard/Profile": [16],
+		"/Dashboard/Stake": [17],
+		"/Forgot-Password": [~18],
+		"/Forgot-Password/Verify": [~19],
+		"/Profile": [20],
+		"/Select-Avatar": [~21],
+		"/Sign-In": [~22],
+		"/Sign-Up": [~23],
+		"/Sign-Up/Verify": [~24]
 	};
 
 export const hooks = {
 	handleError: (({ error }) => { console.error(error) }),
 	
-	reroute: (() => {}),
-	transport: {}
+	reroute: universal_hooks.reroute || (() => {}),
+	transport: universal_hooks.transport || {}
 };
 
 export const decoders = Object.fromEntries(Object.entries(hooks.transport).map(([k, v]) => [k, v.decode]));

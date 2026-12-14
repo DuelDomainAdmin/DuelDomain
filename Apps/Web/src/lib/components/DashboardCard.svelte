@@ -1,4 +1,6 @@
 <script lang="ts">
+ import { user } from '$lib/features/user/me';
+ import { ROUTES } from '$lib/config/routes';
 
 </script>
 
@@ -11,15 +13,19 @@
 
           <span class="text-2xl font-bold mt-5">
             
-              Welcome Enigma
+              Welcome {user.username}
           </span>
 
            <p class="text-xs font-bold text-charcoal-white mt-2">EARNED</p>
-                   <p class="text-lg font-bold">2000 <span class="text-xs text-charcoal-white">$DUEL</span></p>
+           <div class="flex items-center gap-1">
+              <p class="text-lg font-bold"> 0 </p>
+             <span class="text-xs text-charcoal-white">$DUEL</span>
+           </div>
+                   
 
                    <div class="flex flex-row gap-4 items-center mt-2">
 
-                    <button class="text-primary btn-white rounded-md px-4 py-1 font-bold">Stake</button>
+                    <a title="stake" href="{ROUTES.stake}" class="text-primary btn-white rounded-md px-4 py-1 font-bold" >Stake</a>
                     <button class="font-bold bg-white/10 backdrop-blur-md px-4 py-1 rounded-md">Claim</button>
 
                    </div>
@@ -27,7 +33,7 @@
                 
                 <div>
 
-                    <div class="rounded-full top-card--balance py-4 px-5">
+                    <div class=" py-4 px-5">
 
                         <div>
                             <p class="text-xl font-bold text-center">

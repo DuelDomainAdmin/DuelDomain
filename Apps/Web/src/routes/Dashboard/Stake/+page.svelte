@@ -13,6 +13,7 @@
   import dash_mk from "$lib/assets/dash_mk.jpg";
   import * as RadioGroup from "$lib/components/ui/radio-group/index.js";
   import { Label } from "$lib/components/ui/label/index.js";
+  import DashboardSideBarFooter from '$lib/components/DashboardSideBarFooter.svelte';
   let selectedPrice: string | null = null;
   let customAmount: string = '';
   let selectedPlatform: string | null = null;
@@ -20,7 +21,8 @@
   let selectedMode: string = '1v1';
   let showModal = false;
   let matchSummary: Record<string, string> | null = null;
-
+  import { ROUTES } from '$lib/config/routes';
+  import { user } from '$lib/features/user/me';
 
   const prices = [
     { duel: '100',  price: '1.0'  },
@@ -34,13 +36,14 @@
     { icon: 'fa-solid fa-display',      platform: 'PC'          },
     { icon: 'fa-brands fa-playstation', platform: 'Playstation' },
     { icon: 'fa-brands fa-xbox',        platform: 'Xbox'        },
+    { icon: 'fa-solid fa-circle-nodes', platform: 'Cross-Platform' },
   ];
 
   const games = [
     { image: dash_cod,      platform: 'fa-solid fa-mobile', duel_count: '200', category: 'mmorpg', tag_color: 'text-purple',    title: 'Call of Duty Mobile' },
-    { image: dash_football, platform: 'fa-solid fa-mobile', duel_count: '196', category: 'mmo',    tag_color: 'text-green',     title: 'Efootball'           },
-    { image: dash_ff,       platform: 'fa-solid fa-mobile', duel_count: '180', category: 'mmorpg', tag_color: 'text-primary',   title: 'Free Fire'           },
-    { image: dash_mk,       platform: 'fa-solid fa-mobile', duel_count: '130', category: 'mmo',    tag_color: 'text-secondary', title: 'Mortal Kombat'       },
+    { image: dash_football, platform: 'fa-solid fa-display', duel_count: '196', category: 'mmo',    tag_color: 'text-green',     title: 'Efootball'           },
+    { image: dash_ff,       platform: 'fa-brands fa-playstation', duel_count: '180', category: 'mmorpg', tag_color: 'text-primary',   title: 'Free Fire'           },
+    { image: dash_mk,       platform: 'fa-brands fa-xbox', duel_count: '130', category: 'mmo',    tag_color: 'text-secondary', title: 'Mortal Kombat'       },
   ];
 
   const modes = [
@@ -79,7 +82,7 @@
   }
 
   const selectable = 'cursor-pointer transition-all duration-150 rounded-md';
-   const ring ='p-[2px] rounded-xl bg-gradient-to-r from-[#0D95FF] via-[#8651AC] to-[#FB00CD]';
+   const ring ='p-[2px] rounded-xl bg-gradient-to-r from-[#0D95FF] via-[#032b4a] to-[#09e4f4]';
 </script>
 
 <div class="px-5 flex flex-row">
@@ -94,10 +97,7 @@
         <DashBoardSideBar active={'Stake'} />
       </div>
     </div>
-    <div class="flex flex-row justify-between items-center">
-      <img class="w-5 h-5 md:w-8 md:h-8 rounded-full" src="https://api.dicebear.com/9.x/adventurer/svg?seed=Jade" alt="" />
-      <button aria-label="Settings"><i class="fa-solid fa-gear text-gray"></i></button>
-    </div>
+     <DashboardSideBarFooter/>
   </div>
 
 
@@ -111,9 +111,23 @@
       </div>
       <div class="flex flex-row items-center gap-2">
         <p class="font-bold text-xs">0 $DUEL</p>
-        <a href="Add-Duels" aria-label="Add Duels" class="btn-secondary rounded-full text-xs px-2 py-2 flex items-center gap-1">
-          <i class="fa-solid fa-plus"></i>
-        </a>
+              {#if user.id}
+    <a
+        href={ROUTES.addDuels}
+        class="btn-secondary rounded-full text-xs px-2 py-2 flex flex-row items-center gap-1"
+        title="Add Duels"
+    >
+        <i class="fa-solid fa-plus"></i>
+    </a>
+{:else}
+    <a
+        href={ROUTES.signIn}
+        class="text-xs px-2 py-2 flex flex-row items-center gap-1"
+        title="Sign In"
+    >
+        <i class="text-discord fa-solid fa-user"></i>
+    </a>
+{/if}
       </div>
     </div>
 
@@ -125,9 +139,23 @@
         </a>
         <div class="flex flex-row items-center gap-2">
           <p class="font-bold text-xs">0 $DUEL</p>
-          <a href="Add-Duels" aria-label="Add Duels" class="btn-secondary rounded-full text-xs px-2 py-2 flex items-center gap-1">
-            <i class="fa-solid fa-plus"></i>
-          </a>
+                   {#if user.id}
+    <a
+        href={ROUTES.addDuels}
+        class="btn-secondary rounded-full text-xs px-2 py-2 flex flex-row items-center gap-1"
+        title="Add Duels"
+    >
+        <i class="fa-solid fa-plus"></i>
+    </a>
+{:else}
+    <a
+        href={ROUTES.signIn}
+        class="text-xs px-2 py-2 flex flex-row items-center gap-1"
+        title="Sign In"
+    >
+        <i class="text-discord fa-solid fa-user"></i>
+    </a>
+{/if}
         </div>
       </div>
       <div class="dashboard_search flex items-center gap-2 px-4 py-2 mt-1 w-full">
@@ -192,39 +220,16 @@
           </div>
 
           
-          <div class="mt-10">
-            <div class="flex flex-row items-center gap-2 mb-2">
-              <div class="bg_grd_one px-3 rounded-full flex items-center justify-center">2</div>
-              <p class="font-bold">SELECT PLATFORM</p>
-            </div>
-
-            <div class="flex flex-row gap-2 items-center flex-wrap">
-              {#each platforms as p}
-                <div
-                  role="button"
-                  tabindex="0"
-                  class="{selectable} {selectedPlatform === p.platform ? ring : ''}"
-                  on:click={() => selectedPlatform = p.platform}
-                  on:keydown={(e) => e.key === 'Enter' && (selectedPlatform = p.platform)}
-                >
-                  <DashboardPlatformSelectCard
-                    icon={p.icon}
-                    platform={p.platform}
-                    active={selectedPlatform === p.platform}
-                  />
-                </div>
-              {/each}
-            </div>
-          </div>
+         
 
        
           <div class="mt-10 mb-10">
             <div class="flex flex-row items-center gap-2 mb-5">
-              <div class="bg_grd_one px-3 rounded-full flex items-center justify-center">3</div>
+              <div class="bg_grd_one px-3 rounded-full flex items-center justify-center">2</div>
               <p class="font-bold">SELECT GAME</p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 w-full">
+            <div class="grid grid-cols-2 md:grid-cols-2 gap-4 w-full">
               {#each games as g}
                 <div
                   role="button"

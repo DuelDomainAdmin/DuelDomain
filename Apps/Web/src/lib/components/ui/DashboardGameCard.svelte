@@ -1,6 +1,7 @@
 <script lang="ts">
     export let link:string;
     export let image:string;
+    export let platform:string;
     export let duel_count:string;
     export let category:string;
     export let tag_color:string;
@@ -10,16 +11,20 @@
   <a class="w-full" href="{link}">
     <div class="dashboard-game-card w-full rounded-md px-3 py-5 h-48 " style="background-image: url('{image}');">
 
-                    <div class="flex flex-row items-center justify-end">
+                   
 
-                        <div class="flex items-center gap-1 text-xs">
+  <div class="flex flex-row items-center justify-between">
+        <div class="text-xs text-charcoal-white">
+          <i class={platform}></i>
+        </div>
 
-                            <i class="fa-solid fa-burst text-green"></i>
-                            {duel_count} Duels
+        <div class="flex items-center gap-1 text-xs">
+          <i class="fa-solid fa-burst text-green"></i>
+          {duel_count} Duels
+        </div>
+      </div>
 
-                        </div>
-
-                    </div>
+                
                 
 
                     <div class="flex flex-col justify-end h-full ">

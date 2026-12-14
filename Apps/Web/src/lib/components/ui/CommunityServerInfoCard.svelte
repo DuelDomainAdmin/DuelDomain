@@ -2,7 +2,7 @@
     
 
     export let title:string;
-    export let count:number;
+    export let count:string;
     export let stat:string;
 
 </script>

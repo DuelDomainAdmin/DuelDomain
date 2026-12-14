@@ -27,34 +27,41 @@ export {};
 
 declare module "$app/types" {
 	export interface AppTypes {
-		RouteId(): "/" | "/About" | "/Blank" | "/Challenges" | "/Community" | "/Contact" | "/Dashboard" | "/Dashboard/Add-Duels" | "/Dashboard/Games" | "/Dashboard/Matches" | "/Dashboard/Stake" | "/Forgot-Password" | "/Games" | "/Home" | "/Rankings" | "/Rewards" | "/Select-Avatar" | "/Sign-In" | "/Sign-Up" | "/Tournaments" | "/Welcome";
+		RouteId(): "/" | "/Admin" | "/Admin/Dashboard" | "/Admin/Dashboard/Operations" | "/Admin/Dashboard/Operations/Games" | "/Admin/Dashboard/Operations/Games/Add" | "/Admin/Dashboard/Operations/Games/Delete" | "/Admin/Dashboard/Operations/Games/Update" | "/Admin/Dashboard/Operations/Games/Update/Game" | "/Admin/Dashboard/Operations/Games/Update/Game/[gameId]" | "/Admin/Sign-In" | "/Admin/Sign-out" | "/Blank" | "/Change-Password" | "/Dashboard" | "/Dashboard/Add-Duels" | "/Dashboard/Games" | "/Dashboard/Matches" | "/Dashboard/Profile" | "/Dashboard/Stake" | "/Forgot-Password" | "/Forgot-Password/Verify" | "/Profile" | "/Select-Avatar" | "/Sign-In" | "/Sign-Out" | "/Sign-Up" | "/Sign-Up/Verify";
 		RouteParams(): {
-			
+			"/Admin/Dashboard/Operations/Games/Update/Game/[gameId]": { gameId: string }
 		};
 		LayoutParams(): {
-			"/": Record<string, never>;
-			"/About": Record<string, never>;
+			"/": { gameId?: string };
+			"/Admin": { gameId?: string };
+			"/Admin/Dashboard": { gameId?: string };
+			"/Admin/Dashboard/Operations": { gameId?: string };
+			"/Admin/Dashboard/Operations/Games": { gameId?: string };
+			"/Admin/Dashboard/Operations/Games/Add": Record<string, never>;
+			"/Admin/Dashboard/Operations/Games/Delete": Record<string, never>;
+			"/Admin/Dashboard/Operations/Games/Update": { gameId?: string };
+			"/Admin/Dashboard/Operations/Games/Update/Game": { gameId?: string };
+			"/Admin/Dashboard/Operations/Games/Update/Game/[gameId]": { gameId: string };
+			"/Admin/Sign-In": Record<string, never>;
+			"/Admin/Sign-out": Record<string, never>;
 			"/Blank": Record<string, never>;
-			"/Challenges": Record<string, never>;
-			"/Community": Record<string, never>;
-			"/Contact": Record<string, never>;
+			"/Change-Password": Record<string, never>;
 			"/Dashboard": Record<string, never>;
 			"/Dashboard/Add-Duels": Record<string, never>;
 			"/Dashboard/Games": Record<string, never>;
 			"/Dashboard/Matches": Record<string, never>;
+			"/Dashboard/Profile": Record<string, never>;
 			"/Dashboard/Stake": Record<string, never>;
 			"/Forgot-Password": Record<string, never>;
-			"/Games": Record<string, never>;
-			"/Home": Record<string, never>;
-			"/Rankings": Record<string, never>;
-			"/Rewards": Record<string, never>;
+			"/Forgot-Password/Verify": Record<string, never>;
+			"/Profile": Record<string, never>;
 			"/Select-Avatar": Record<string, never>;
 			"/Sign-In": Record<string, never>;
+			"/Sign-Out": Record<string, never>;
 			"/Sign-Up": Record<string, never>;
-			"/Tournaments": Record<string, never>;
-			"/Welcome": Record<string, never>
+			"/Sign-Up/Verify": Record<string, never>
 		};
-		Pathname(): "/" | "/About" | "/About/" | "/Blank" | "/Blank/" | "/Challenges" | "/Challenges/" | "/Community" | "/Community/" | "/Contact" | "/Contact/" | "/Dashboard" | "/Dashboard/" | "/Dashboard/Add-Duels" | "/Dashboard/Add-Duels/" | "/Dashboard/Games" | "/Dashboard/Games/" | "/Dashboard/Matches" | "/Dashboard/Matches/" | "/Dashboard/Stake" | "/Dashboard/Stake/" | "/Forgot-Password" | "/Forgot-Password/" | "/Games" | "/Games/" | "/Home" | "/Home/" | "/Rankings" | "/Rankings/" | "/Rewards" | "/Rewards/" | "/Select-Avatar" | "/Select-Avatar/" | "/Sign-In" | "/Sign-In/" | "/Sign-Up" | "/Sign-Up/" | "/Tournaments" | "/Tournaments/" | "/Welcome" | "/Welcome/";
+		Pathname(): "/" | "/Admin" | "/Admin/" | "/Admin/Dashboard" | "/Admin/Dashboard/" | "/Admin/Dashboard/Operations" | "/Admin/Dashboard/Operations/" | "/Admin/Dashboard/Operations/Games" | "/Admin/Dashboard/Operations/Games/" | "/Admin/Dashboard/Operations/Games/Add" | "/Admin/Dashboard/Operations/Games/Add/" | "/Admin/Dashboard/Operations/Games/Delete" | "/Admin/Dashboard/Operations/Games/Delete/" | "/Admin/Dashboard/Operations/Games/Update" | "/Admin/Dashboard/Operations/Games/Update/" | "/Admin/Dashboard/Operations/Games/Update/Game" | "/Admin/Dashboard/Operations/Games/Update/Game/" | `/Admin/Dashboard/Operations/Games/Update/Game/${string}` & {} | `/Admin/Dashboard/Operations/Games/Update/Game/${string}/` & {} | "/Admin/Sign-In" | "/Admin/Sign-In/" | "/Admin/Sign-out" | "/Admin/Sign-out/" | "/Blank" | "/Blank/" | "/Change-Password" | "/Change-Password/" | "/Dashboard" | "/Dashboard/" | "/Dashboard/Add-Duels" | "/Dashboard/Add-Duels/" | "/Dashboard/Games" | "/Dashboard/Games/" | "/Dashboard/Matches" | "/Dashboard/Matches/" | "/Dashboard/Profile" | "/Dashboard/Profile/" | "/Dashboard/Stake" | "/Dashboard/Stake/" | "/Forgot-Password" | "/Forgot-Password/" | "/Forgot-Password/Verify" | "/Forgot-Password/Verify/" | "/Profile" | "/Profile/" | "/Select-Avatar" | "/Select-Avatar/" | "/Sign-In" | "/Sign-In/" | "/Sign-Out" | "/Sign-Out/" | "/Sign-Up" | "/Sign-Up/" | "/Sign-Up/Verify" | "/Sign-Up/Verify/";
 		ResolvedPathname(): `${"" | `/${string}`}${ReturnType<AppTypes['Pathname']>}`;
 		Asset(): "/robots.txt" | string & {};
 	}

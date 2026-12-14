@@ -3,6 +3,8 @@
 @use "./mixins" as *;
 @use "./colors" as *;
 @use "./typography" as *;
+@use "./buttons" as *;
+@use "./links" as *;
 html,body{
     background-color: $color-black;
     color: $color-white;

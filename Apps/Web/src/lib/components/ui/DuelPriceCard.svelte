@@ -15,7 +15,7 @@ export let price:string;
         {duel}
     </p>
 
-    <p class="text-center text-xs {active ? 'text-white' : 'text-primary'}">
+    <p class="text-center text-xs {active ? 'text-white' : 'text-discord'}">
         $duel
          
     </p>

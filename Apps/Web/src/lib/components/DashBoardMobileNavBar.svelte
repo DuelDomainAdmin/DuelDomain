@@ -1,5 +1,6 @@
 <script lang="ts">
     import DashBoardMobileNavItem from "./ui/DashBoardMobileNavItem.svelte";
+    import NavMoreMobile from "./NavMoreMobile.svelte";
 
     export let active: string | number = 'Home';
 
@@ -8,7 +9,7 @@
         { name: 'Games',   icon: 'fa-solid fa-gamepad',  link: '../Dashboard/Games/', slot: 'nav' },
         { name: 'Stake',   icon: 'fa-solid fa-wallet',   link: '../Dashboard/Stake/', slot: 'centered' },
         { name: 'Matches', icon: 'fa-solid fa-burst',    link: '../Dashboard/Matches', slot: 'nav' },
-        { name: 'More',    icon: 'fa-solid fa-ellipsis', link: '../', slot: 'nav' },
+        { name: 'More',    icon: 'fa-solid fa-ellipsis', link: '../', slot: 'more' },
     ];
 
     function isActive(item: { name: string }, index: number): boolean {
@@ -21,6 +22,8 @@
         }
         return active.toLowerCase() === item.name.toLowerCase();
     }
+
+    
 </script>
 
 <div class="Dashboard-mobile-navbar w-full px-2 py-4 fixed bottom-0 bg-black xl:hidden">
@@ -35,6 +38,8 @@
                         <span class="font-bold text-xs">{item.name}</span>
                     </a>
                 </div>
+            {:else if item.slot === 'more'}
+                <NavMoreMobile />
             {:else}
                 <DashBoardMobileNavItem
                     active={isActive(item, i)}
