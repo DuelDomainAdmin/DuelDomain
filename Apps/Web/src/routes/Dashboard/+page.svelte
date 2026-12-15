@@ -1,5 +1,7 @@
 <script lang="ts">
-  import logo from '$lib/assets/logo.png';
+  import DashboardLogo from '$lib/components/DashboardLogo.svelte';
+  import SearchBarA from '$lib/components/SearchBarA.svelte';
+  import DashboardTopbarEnd from '$lib/components/DashboardTopbarEnd.svelte';
   import DashBoardSideBar from '$lib/components/DashBoardSideBar.svelte';
   import DashboardCard from '$lib/components/DashboardCard.svelte';
   import dash_cod from "$lib/assets/dash_cod.jpg"
@@ -11,9 +13,6 @@
   import DashBoardReward from '$lib/components/ui/DashBoardReward.svelte';
   import DashBoardMobileNavBar from '$lib/components/DashBoardMobileNavBar.svelte';
   import DashboardSideBarFooter from '$lib/components/DashboardSideBarFooter.svelte';
-  import { ROUTES } from '$lib/config/routes';
-  import { user } from '$lib/features/user/me';
-  
 </script>
 
 <div class="px-5 flex flex-row">
@@ -23,12 +22,7 @@
     <div>
       <div>
        
-          <img
-            src={logo}
-            alt="Duel Domain Logo"
-            class="xl:w-15 xl:h-15 w-10 h-10"
-          />
-      
+         <DashboardLogo/>
       </div>
 
       <div class="mt-5">
@@ -43,35 +37,9 @@
   <div class="w-full xl:w-5/6 xl:px-2  dashboard-aside flex flex-col">
 
     <div class="hidden xl:flex flex-row justify-between py-4 items-center sticky top-0 z-10 bg-black">
-      <div class="dashboard_search flex items-center justify-center w-100 gap-2 px-4 py-2">
-        <i class="fa-solid fa-magnifying-glass text-xs text-gray"></i>
-        <input class="text-xs w-full" type="text" placeholder="Search for challenges , games or hosts">
-      </div>
+      <SearchBarA style={'dashboard_search flex items-center justify-center w-100 gap-2 px-4 py-2'}/>
 
-      <div class="flex flex-row items-center gap-2">
-        <div>
-          <p class="font-bold text-xs">0 $DUEL</p>
-        </div>
-        <div>
-    {#if user.id}
-    <a
-        href={ROUTES.addDuels}
-        class="btn-secondary rounded-full text-xs px-2 py-2 flex flex-row items-center gap-1"
-        title="Add Duels"
-    >
-        <i class="fa-solid fa-plus"></i>
-    </a>
-{:else}
-    <a
-        href={ROUTES.signIn}
-        class="text-xs px-2 py-2 flex flex-row items-center gap-1"
-        title="Sign In"
-    >
-        <i class="text-discord fa-solid fa-user"></i>
-    </a>
-{/if}
-        </div>
-      </div>
+     <DashboardTopbarEnd/>
     </div>
 
 
@@ -82,46 +50,14 @@
         <div>
 
 
-        <a href="../">
-          <img
-            src={logo}
-            alt="Duel Domain Logo"
-            class="xl:w-15 xl:h-15 w-10 h-10"
-          />
-        </a>
+       <DashboardLogo/>
       </div>
 
-      <div class="flex flex-row items-center gap-2">
-        <div>
-          <p class="font-bold text-xs">0 $DUEL</p>
-        </div>
-        <div>
-                       {#if user.id}
-    <a
-        href={ROUTES.addDuels}
-        class="btn-secondary rounded-full text-xs px-2 py-2 flex flex-row items-center gap-1"
-        title="Add Duels"
-    >
-        <i class="fa-solid fa-plus"></i>
-    </a>
-{:else}
-    <a
-        href={ROUTES.signIn}
-        class="text-xs px-2 py-2 flex flex-row items-center gap-1"
-        title="Sign In"
-    >
-        <i class="text-discord fa-solid fa-user"></i>
-    </a>
-{/if}
-        </div>
-      </div>
+      <DashboardTopbarEnd/>
 
     </div>
 
-    <div class="dashboard_search flex items-center justify-center w-full gap-2 px-4 py-2 mt-1">
-        <i class="fa-solid fa-magnifying-glass text-xs text-gray"></i>
-        <input class="text-xs w-full" type="text" placeholder="Search for challenges , games or hosts">
-      </div>
+    <SearchBarA style={'dashboard_search flex items-center justify-center w-full gap-2 px-4 py-2 mt-1'} />
 
     </div>
     
