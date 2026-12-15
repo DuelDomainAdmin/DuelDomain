@@ -1,5 +1,4 @@
 import { ROUTES } from './routes';
-
 export const PROTECTED_ROUTES: string[] = [
     ROUTES.selectAvatar,
     ROUTES.addDuels,
