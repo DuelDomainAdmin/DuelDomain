@@ -50,8 +50,7 @@
 
   const modes = [
     { value: '1v1',              label: '1v1',              description: 'Play against one opponent' },
-    { value: 'Team Death Match', label: 'Team Death Match', description: 'Form teams and compete'    },
-    { value: 'Battle Royale',    label: 'Battle Royale',    description: 'Last team standing wins'   },
+    
   ];
 
  
