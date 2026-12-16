@@ -4,10 +4,10 @@
   import DashboardTopbarEnd from '$lib/components/DashboardTopbarEnd.svelte';
   import DashBoardSideBar from '$lib/components/DashBoardSideBar.svelte';
   import DashboardCard from '$lib/components/DashboardCard.svelte';
-  import dash_cod from "$lib/assets/dash_cod.jpg"
-  import dash_football from "$lib/assets/dash_football.jpg"
-  import dash_ff from "$lib/assets/dash_ff.jpg";
-  import dash_mk from "$lib/assets/dash_mk.jpg";
+  import dash_cod from "$lib/assets/Game-Banners/cod.jpg"
+  import dash_efc from "$lib/assets/Game-Banners/efc.jpg"
+  import dash_pub from "$lib/assets/Game-Banners/pub.jpg";
+  import dash_tkn from "$lib/assets/Game-banners/tkn.jpg";
   import DashboardGameCard from '$lib/components/ui/DashboardGameCard.svelte';
   import OngoingMatchCard from '$lib/components/ui/OngoingMatchCard.svelte';
   import DashBoardReward from '$lib/components/ui/DashBoardReward.svelte';
@@ -94,13 +94,13 @@
 
           <div class="dashboard-games mt-1">
             <div class="flex flex-row gap-2 items-center">
-              <DashboardGameCard link={'../'} image={dash_cod} platform={'fa-solid fa-mobile'} duel_count={'200'} category={'mmorpg'} tag_color={'text-secondary'} title={'Call of Duty Mobile'}/>
-              <DashboardGameCard link={'../'} image={dash_football} platform={'fa-solid fa-display'} duel_count={'196'} category={'mmo'} tag_color={'text-green'} title={'Efootball'}/>
+              <DashboardGameCard link={'../'} image={dash_cod} platform={'fa-solid fa-mobile'}  category={'FPS'} tag_color={'text-secondary'} title={'Call of Duty: Mobile'}/>
+              <DashboardGameCard link={'../'} image={dash_efc} platform={'fa-solid fa-mobile'}  category={'Football Sim'} tag_color={'text-green'} title={'Efootball Mobile'}/>
             </div>
 
             <div class="flex flex-row gap-2 items-center mt-5">
-              <DashboardGameCard link={'../'} image={dash_ff} platform={'fa-brands fa-playstation'} duel_count={'180'} category={'mmorpg'} tag_color={'text-secondary'} title={'Free Fire'}/>
-              <DashboardGameCard link={'../'} image={dash_mk} platform={'fa-brands fa-xbox'} duel_count={'130'} category={'mmo'} tag_color={'text-secondary'} title={'Mortal Kombat'}/>
+              <DashboardGameCard link={'../'} image={dash_pub} platform={'fa-solid fa-mobile'}  category={'tactical Shooter'} tag_color={'text-secondary'} title={'PUBG Mobile'}/>
+              <DashboardGameCard link={'../'} image={dash_tkn} platform={'fa-solid fa-circle-nodes'}  category={'Martial Arts'} tag_color={'text-secondary'} title={'Tekken 8'}/>
             </div>
           </div>
 

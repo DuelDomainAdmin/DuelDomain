@@ -2,7 +2,7 @@
     export let link:string;
     export let image:string;
     export let platform:string;
-    export let duel_count:string;
+    // export let duel_count:string;
     export let category:string;
     export let tag_color:string;
     export let title:string;
@@ -20,7 +20,7 @@
 
         <div class="flex items-center gap-1 text-xs">
           <i class="fa-solid fa-burst text-green"></i>
-          {duel_count} Duels
+          <!-- {duel_count} Duels -->
         </div>
       </div>
 

@@ -1,7 +1,7 @@
 <script lang="ts">
   export let link: string | undefined = undefined;
   export let image: string;
-  export let duel_count: string;
+  // export let duel_count: string;
   export let platform: string;
   export let category: string;
   export let tag_color: string;
@@ -21,7 +21,7 @@
 
         <div class="flex items-center gap-1 text-xs">
           <i class="fa-solid fa-burst text-green"></i>
-          {duel_count} Duels
+          <!-- {duel_count} Duels -->
         </div>
       </div>
 
@@ -50,7 +50,7 @@
 
       <div class="flex items-center gap-1 text-xs">
         <i class="fa-solid fa-burst text-green"></i>
-        {duel_count} Duels
+        <!-- {duel_count} Duels -->
       </div>
     </div>
 

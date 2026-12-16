@@ -7,10 +7,10 @@
   import DashBoardMobileNavBar from '$lib/components/DashBoardMobileNavBar.svelte';
   import DashboardPlatformSelectCard from '$lib/components/ui/DashboardPlatformSelectCard.svelte';
   import PlatformGameCard from '$lib/components/ui/PlatformGameCard.svelte';
-   import dash_cod from "$lib/assets/dash_cod.jpg"
-  import dash_football from "$lib/assets/dash_football.jpg"
-  import dash_ff from "$lib/assets/dash_ff.jpg";
-  import dash_mk from "$lib/assets/dash_mk.jpg";
+   import dash_cod from "$lib/assets/Game-Banners/cod.jpg"
+  import dash_football from "$lib/assets/Game-Banners/efc.jpg"
+  import dash_ff from "$lib/assets/Game-Banners/pub.jpg";
+  import dash_mk from "$lib/assets/Game-Banners/tkn.jpg";
   import DashboardSideBarFooter from '$lib/components/DashboardSideBarFooter.svelte';
 </script>
 
@@ -96,15 +96,14 @@
 
         <div class="mt-5 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-4 w-full">
 
-            <PlatformGameCard link={'../'} image={dash_cod} platform={'fa-solid fa-mobile'} duel_count={'200'} category={'mmorpg'} tag_color={'text-secondary'} title={'Call of Duty Mobile'}/>
-              <PlatformGameCard link={'../'} image={dash_football} platform={'fa-solid fa-display'} duel_count={'196'} category={'mmo'} tag_color={'text-green'} title={'Efootball'}/>
+            <PlatformGameCard link={'../'} image={dash_cod} platform={'fa-solid fa-mobile'}  category={'fps'} tag_color={'text-secondary'} title={'Call of Duty: Mobile'}/>
+              <PlatformGameCard link={'../'} image={dash_football} platform={'fa-solid fa-display'} category={'Sports sim'} tag_color={'text-green'} title={'Efootball'}/>
           
 
           
-              <PlatformGameCard link={'../'} image={dash_ff} platform={'fa-brands fa-playstation'} duel_count={'180'} category={'mmorpg'} tag_color={'text-secondary'} title={'Free Fire'}/>
-              <PlatformGameCard link={'../'} image={dash_mk} platform={'fa-brands fa-xbox'} duel_count={'130'} category={'mmo'} tag_color={'text-secondary'} title={'Mortal Kombat'}/>
+              <PlatformGameCard link={'../'} image={dash_ff} platform={'fa-brands fa-playstation'} category={'Tactical shooter'} tag_color={'text-secondary'} title={'PUBG'}/>
 
-                <PlatformGameCard link={'../'} image={dash_mk} platform={'fa-solid fa-circle-nodes'} duel_count={'130'} category={'mmo'} tag_color={'text-secondary'} title={'Mortal Kombat'}/>
+                <PlatformGameCard link={'../'} image={dash_mk} platform={'fa-solid fa-circle-nodes'} category={'Martial arts'} tag_color={'text-secondary'} title={'Tekken 8'}/>
 
 
               </div>

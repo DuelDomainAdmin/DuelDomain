@@ -42,10 +42,10 @@
   ];
 
   const games = [
-    { image: dash_cod,      platform: 'fa-solid fa-mobile', duel_count: '200', category: 'mmorpg', tag_color: 'text-purple',    title: 'Call of Duty Mobile' },
-    { image: dash_football, platform: 'fa-solid fa-display', duel_count: '196', category: 'mmo',    tag_color: 'text-green',     title: 'Efootball'           },
-    { image: dash_ff,       platform: 'fa-brands fa-playstation', duel_count: '180', category: 'mmorpg', tag_color: 'text-primary',   title: 'Free Fire'           },
-    { image: dash_mk,       platform: 'fa-brands fa-xbox', duel_count: '130', category: 'mmo',    tag_color: 'text-secondary', title: 'Mortal Kombat'       },
+    { image: dash_cod,      platform: 'fa-solid fa-mobile',  category: 'mmorpg', tag_color: 'text-purple',    title: 'Call of Duty Mobile' },
+    { image: dash_football, platform: 'fa-solid fa-display', category: 'mmo',    tag_color: 'text-green',     title: 'Efootball'           },
+    { image: dash_ff,       platform: 'fa-brands fa-playstation', category: 'mmorpg', tag_color: 'text-primary',   title: 'Free Fire'           },
+    { image: dash_mk,       platform: 'fa-brands fa-xbox', category: 'mmo',    tag_color: 'text-secondary', title: 'Mortal Kombat'       },
   ];
 
   const modes = [
@@ -194,7 +194,6 @@
                   <PlatformGameCard
                     image={g.image}
                     platform={g.platform}
-                    duel_count={g.duel_count}
                     category={g.category}
                     tag_color={g.tag_color}
                     title={g.title}
