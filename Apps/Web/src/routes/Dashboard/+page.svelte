@@ -64,7 +64,7 @@
 
     <div class="flex flex-row gap-2 mt-4">
 
-      <div class="main w-full xl:w-4/5 xl:px-3 dashboard-aside--main">
+      <div class="main w-full xl:w-4/5 xl:px-3 dashboard-aside--main pb-10">
         <DashboardCard/>
 
         <div class="server-stats-mobile xl:hidden flex flex-row gap-3 mt-5 justify-center items-center">
@@ -92,8 +92,8 @@
             </div>
           </div>
 
-          <div class="dashboard-games mt-1 mb-5">
-            <div class="flex flex-row gap-2 items-center">
+          <div class="dashboard-games mt-1">
+            <div class="flex flex-row gap-2 items-center ">
               <DashboardGameCard link={'../'} image={dash_cod} platform={'fa-solid fa-mobile'}  category={'FPS'} tag_color={'text-secondary'} title={'Call of Duty: Mobile'}/>
               <DashboardGameCard link={'../'} image={dash_efc} platform={'fa-solid fa-mobile'}  category={'Football Sim'} tag_color={'text-green'} title={'Efootball Mobile'}/>
             </div>
