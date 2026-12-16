@@ -92,7 +92,7 @@
             </div>
           </div>
 
-          <div class="dashboard-games mt-1">
+          <div class="dashboard-games mt-1 mb-5">
             <div class="flex flex-row gap-2 items-center">
               <DashboardGameCard link={'../'} image={dash_cod} platform={'fa-solid fa-mobile'}  category={'FPS'} tag_color={'text-secondary'} title={'Call of Duty: Mobile'}/>
               <DashboardGameCard link={'../'} image={dash_efc} platform={'fa-solid fa-mobile'}  category={'Football Sim'} tag_color={'text-green'} title={'Efootball Mobile'}/>
@@ -106,11 +106,11 @@
 
           <div class="ongoing-matches-mobile xl:hidden">
 
-            <div class="flex flex-row items-center text-xs mt-3">
+            <!-- <div class="flex flex-row items-center text-xs mt-3">
           <i class="fa-solid fa-burst text-green"></i>
           <p>Ongoing Matches</p>
-        </div>
-
+        </div> -->
+<!-- 
         <div class="flex flex-row items-center justify-center w-full gap-2">
       
        <OngoingMatchCard match_id={'khs56'} timestamp={'0:33'} player_one="Liam" player_one_wins={'11'} player_two={'Amaya'} player_two_wins={'10'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_avatar={'https://api.dicebear.com/9.x/big-smile/svg?seed=Amaya'} match_link={'../'}/>
@@ -120,11 +120,11 @@
           
          
 
-        </div>
+        </div> -->
 
           </div>
 
-          <div class="mt-10 mb-30 dashboard-rewards">
+          <!-- <div class="mt-10 mb-30 dashboard-rewards">
 
            <p class="text-lg font-bold">
 
@@ -145,7 +145,7 @@
             
             
 
-          </div>
+          </div> -->
         </div>
 
         
@@ -163,14 +163,14 @@
           $5000 DUEL
         </div>
 
-        <div class="flex flex-row items-center text-xs mt-3">
+        <!-- <div class="flex flex-row items-center text-xs mt-3">
           <i class="fa-solid fa-burst text-green"></i>
           <p>Ongoing Matches</p>
         </div>
 
        <OngoingMatchCard match_id={'khs56'} timestamp={'0:33'} player_one="Liam" player_one_wins={'11'} player_two={'Amaya'} player_two_wins={'10'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_avatar={'https://api.dicebear.com/9.x/big-smile/svg?seed=Amaya'} match_link={'../'}/>
 
-       <OngoingMatchCard match_id={'khs56'} timestamp={'0:33'} player_one="Liam" player_one_wins={'11'} player_two={'Amaya'} player_two_wins={'10'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_avatar={'https://api.dicebear.com/9.x/big-smile/svg?seed=Amaya'} match_link={'../'}/>
+       <OngoingMatchCard match_id={'khs56'} timestamp={'0:33'} player_one="Liam" player_one_wins={'11'} player_two={'Amaya'} player_two_wins={'10'} player_one_avatar={'https://api.dicebear.com/9.x/bottts/svg?seed=Avery'} player_two_avatar={'https://api.dicebear.com/9.x/big-smile/svg?seed=Amaya'} match_link={'../'}/> -->
 
       </div>
 
