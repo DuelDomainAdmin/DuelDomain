@@ -7,7 +7,7 @@
   import dash_cod from "$lib/assets/Game-Banners/cod.jpg"
   import dash_efc from "$lib/assets/Game-Banners/efc.jpg"
   import dash_pub from "$lib/assets/Game-Banners/pub.jpg";
-  import dash_tkn from "$lib/assets/Game-banners/tkn.jpg";
+   import dash_tkn from "$lib/assets/Game-Banners/tkn.jpg";
   import DashboardGameCard from '$lib/components/ui/DashboardGameCard.svelte';
   import OngoingMatchCard from '$lib/components/ui/OngoingMatchCard.svelte';
   import DashBoardReward from '$lib/components/ui/DashBoardReward.svelte';
