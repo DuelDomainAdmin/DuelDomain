@@ -1,5 +1,5 @@
 import { browser } from '$app/environment';
-import type { Game } from '../types';
+import type { Game } from './types';
 
 const ENDPOINT = '/api/games';
 const LOAD_ERROR = 'Could not load games. Please try again.';
@@ -45,13 +45,14 @@ class GameList {
         try {
             const response = await fetch(ENDPOINT);
 
-            if (!response.ok) throw new Error('Request failed');
+            if (!response.ok) throw new Error(`Request failed: ${response.status}`);
 
             const body = (await response.json()) as { games: Game[] };
 
             this.#games = body.games;
             this.#error = null;
-        } catch {
+        } catch (error) {
+            console.error('gamelist:', error);
             this.#error = LOAD_ERROR;
         } finally {
             this.#loading = false;

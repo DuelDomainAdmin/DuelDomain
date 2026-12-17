@@ -1,5 +1,3 @@
-
-
 <script lang="ts">
   import DashboardLogo from '$lib/components/DashboardLogo.svelte';
   import SearchBarB from '$lib/components/SearchBarB.svelte';
@@ -9,13 +7,13 @@
   import DuelPriceCard from '$lib/components/ui/DuelPriceCard.svelte';
   import DashboardPlatformSelectCard from '$lib/components/ui/DashboardPlatformSelectCard.svelte';
   import PlatformGameCard from '$lib/components/ui/PlatformGameCard.svelte';
-  import dash_cod from "$lib/assets/dash_cod.jpg";
-  import dash_football from "$lib/assets/dash_football.jpg";
-  import dash_ff from "$lib/assets/dash_ff.jpg";
-  import dash_mk from "$lib/assets/dash_mk.jpg";
-  import * as RadioGroup from "$lib/components/ui/radio-group/index.js";
-  import { Label } from "$lib/components/ui/label/index.js";
+  import * as RadioGroup from '$lib/components/ui/radio-group/index.js';
+  import { Label } from '$lib/components/ui/label/index.js';
   import DashboardSideBarFooter from '$lib/components/DashboardSideBarFooter.svelte';
+  import { ROUTES } from '$lib/config/routes';
+  import { user } from '$lib/features/user/me';
+  import { gamelist } from '$lib/features/games/list.svelte';
+
   let selectedPrice: string | null = null;
   let customAmount: string = '';
   let selectedPlatform: string | null = null;
@@ -23,8 +21,6 @@
   let selectedMode: string = '1v1';
   let showModal = false;
   let matchSummary: Record<string, string> | null = null;
-  import { ROUTES } from '$lib/config/routes';
-  import { user } from '$lib/features/user/me';
 
   const prices = [
     { duel: '100',  price: '1.0'  },
@@ -41,19 +37,10 @@
     { icon: 'fa-solid fa-circle-nodes', platform: 'Cross-Platform' },
   ];
 
-  const games = [
-    { image: dash_cod,      platform: 'fa-solid fa-mobile',  category: 'mmorpg', tag_color: 'text-purple',    title: 'Call of Duty Mobile' },
-    { image: dash_football, platform: 'fa-solid fa-display', category: 'mmo',    tag_color: 'text-green',     title: 'Efootball'           },
-    { image: dash_ff,       platform: 'fa-brands fa-playstation', category: 'mmorpg', tag_color: 'text-primary',   title: 'Free Fire'           },
-    { image: dash_mk,       platform: 'fa-brands fa-xbox', category: 'mmo',    tag_color: 'text-secondary', title: 'Mortal Kombat'       },
-  ];
-
   const modes = [
-    { value: '1v1',              label: '1v1',              description: 'Play against one opponent' },
-    
+    { value: '1v1', label: '1v1', description: 'Play against one opponent' },
   ];
 
- 
   $: effectiveStake  = customAmount ? parseFloat(customAmount) : selectedPrice ? parseFloat(selectedPrice) : 0;
   $: platformFee     = +(effectiveStake * 0.05).toFixed(2);
   $: potentialPayout = +(effectiveStake * 2 - platformFee).toFixed(2);
@@ -83,43 +70,38 @@
   }
 
   const selectable = 'cursor-pointer transition-all duration-150 rounded-md';
-   const ring ='p-[2px] rounded-xl bg-gradient-to-r from-[#0D95FF] via-[#032b4a] to-[#09e4f4]';
+  const ring = 'p-[2px] rounded-xl bg-gradient-to-r from-[#0D95FF] via-[#032b4a] to-[#09e4f4]';
 </script>
 
 <div class="px-5 flex flex-row">
 
-
   <div class="w-1/6 hidden xl:flex flex-col justify-between dashboard-navbar sticky top-0 h-screen">
     <div>
-     <DashboardLogo/>
+      <DashboardLogo/>
       <div class="mt-5">
         <DashBoardSideBar active={'Stake'} />
       </div>
     </div>
-     <DashboardSideBarFooter/>
+    <DashboardSideBarFooter/>
   </div>
-
 
   <div class="w-full xl:w-5/6 xl:px-2 dashboard-aside flex flex-col">
 
-    
     <div class="hidden xl:flex flex-row justify-between py-4 items-center sticky top-0 z-10 bg-black">
-     <SearchBarB style={'dashboard_search flex items-center gap-2 px-4 py-2'} />
-     <DashboardTopbarEnd/>
+      <SearchBarB style={'dashboard_search flex items-center gap-2 px-4 py-2'} />
+      <DashboardTopbarEnd/>
     </div>
 
-  
     <div class="xl:hidden dashboard-mobile-top-bar">
       <div class="flex flex-row justify-between items-center mt-1">
-       <DashboardLogo/>
-       <DashboardTopbarEnd/>
+        <DashboardLogo/>
+        <DashboardTopbarEnd/>
       </div>
       <SearchBarB style={'dashboard_search flex items-center gap-2 px-4 py-2 mt-1 w-full'}/>
     </div>
 
     <div class="flex flex-col lg:flex-row gap-2 mt-4">
 
-     
       <div class="main w-full lg:w-4/5 xl:px-3 dashboard-aside--main ">
 
         <div class="flex flex-row items-center justify-between flex-wrap">
@@ -140,7 +122,6 @@
 
         <div class="mt-5">
 
-        
           <div>
             <div class="flex flex-row items-center gap-2 mb-5">
               <div class="bg_grd_one px-3 rounded-full flex items-center justify-center">1</div>
@@ -172,10 +153,6 @@
             </div>
           </div>
 
-          
-         
-
-       
           <div class="mt-10 mb-10">
             <div class="flex flex-row items-center gap-2 mb-5">
               <div class="bg_grd_one px-3 rounded-full flex items-center justify-center">2</div>
@@ -183,21 +160,20 @@
             </div>
 
             <div class="grid grid-cols-2 md:grid-cols-2 gap-4 w-full">
-              {#each games as g}
+              {#each gamelist.all as game (game.id)}
                 <div
                   role="button"
                   tabindex="0"
-                  class="{selectable} {selectedGame === g.title ? ring : ''}"
-                  on:click={() => selectedGame = g.title}
-                  on:keydown={(e) => e.key === 'Enter' && (selectedGame = g.title)}
+                  class="{selectable} {selectedGame === game.name ? ring : ''}"
+                  on:click={() => selectedGame = game.name}
+                  on:keydown={(e) => e.key === 'Enter' && (selectedGame = game.name)}
                 >
                   <PlatformGameCard
-                    image={g.image}
-                    platform={g.platform}
-                    category={g.category}
-                    tag_color={g.tag_color}
-                    title={g.title}
-                  
+                    image={game.banner}
+                    platform={game.platformIcon}
+                    category={game.gameType}
+                    tag_color={'text-discord'}
+                    title={game.name}
                   />
                 </div>
               {/each}
@@ -207,7 +183,6 @@
         </div>
       </div>
 
-     
       <div class="dashboard-aside--side lg:w-1/5 xl:flex flex-col  top-0 h-screen ">
         <p class="font-bold">MATCH MODE</p>
 
@@ -285,16 +260,13 @@
 
 <DashBoardMobileNavBar active={'Stake'} />
 
-
 {#if showModal && matchSummary}
- 
   <div
     role="none"
     class="fixed inset-0 bg-black/80 z-50 flex items-center justify-center"
     on:click={closeModal}
     on:keydown={onBackdropKey}
   >
-   
     <div
       role="dialog"
       aria-modal="true"

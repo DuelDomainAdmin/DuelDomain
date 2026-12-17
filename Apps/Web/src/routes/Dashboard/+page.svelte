@@ -4,17 +4,13 @@
   import DashboardTopbarEnd from '$lib/components/DashboardTopbarEnd.svelte';
   import DashBoardSideBar from '$lib/components/DashBoardSideBar.svelte';
   import DashboardCard from '$lib/components/DashboardCard.svelte';
-  import dash_cod from "$lib/assets/Game-Banners/cod.jpg"
-  import dash_efc from "$lib/assets/Game-Banners/efc.jpg"
-  import dash_pub from "$lib/assets/Game-Banners/pub.jpg";
-   import dash_tkn from "$lib/assets/Game-Banners/tkn.jpg";
   import DashboardGameCard from '$lib/components/ui/DashboardGameCard.svelte';
   import OngoingMatchCard from '$lib/components/ui/OngoingMatchCard.svelte';
   import DashBoardReward from '$lib/components/ui/DashBoardReward.svelte';
   import DashBoardMobileNavBar from '$lib/components/DashBoardMobileNavBar.svelte';
   import DashboardSideBarFooter from '$lib/components/DashboardSideBarFooter.svelte';
   import DisclaimerPopup from '$lib/components/DisclaimerPopup.svelte';
-  import { gamelist } from '$lib/features/games/list';
+  import { gamelist } from '$lib/features/games/list.svelte';
 </script>
 <DisclaimerPopup/>
 <div class="px-5 flex flex-row">
@@ -95,19 +91,15 @@
           </div>
 
           <div class="dashboard-games mt-1">
-            <div class="flex flex-row gap-2 items-center ">
-                             {#each gamelist.limit(4) as game (game.id)}
+    <div class="grid grid-cols-2 gap-4 ">
+      {#each gamelist.limit(4) as game (game.id)}
     <DashboardGameCard
         image={game.banner}
         platform={game.platformIcon}
         category={game.gameType}
-        tag_color={game.tagColor}
+        tag_color={'text-discord'}
         title={game.name}
     />
-{:else}
-    <p class="text-gray">
-        {gamelist.loading ? 'Loading games...' : (gamelist.error ?? 'No games yet.')}
-    </p>
 {/each}
             </div>
           </div>

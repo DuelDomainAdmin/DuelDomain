@@ -1,39 +1,31 @@
-export interface MatchModeResponse {
+export interface GameMode {
     id: string;
     name: string;
     description: string;
 }
 
-export interface GameResponse {
+export interface GameApi {
     id: string;
     name: string;
     platform: string;
     banner: string;
     game_type: string;
     match_description: string;
-    match_modes: MatchModeResponse[];
+    match_modes: GameMode[];
     is_active: boolean;
 }
 
 export interface GameListResponse {
-    games: GameResponse[];
-}
-
-export interface MatchMode {
-    id: string;
-    name: string;
-    description: string;
+    games: GameApi[];
 }
 
 export interface Game {
     id: string;
     name: string;
     platform: string;
-    platformIcon: string;
     banner: string;
     gameType: string;
-    tagColor: string;
-    description: string;
-    matchModes: MatchMode[];
+    matchDescription: string;
+    matchModes: GameMode[];
     isActive: boolean;
 }

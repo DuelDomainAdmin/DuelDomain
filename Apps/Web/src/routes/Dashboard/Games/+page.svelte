@@ -12,7 +12,7 @@
   import dash_ff from "$lib/assets/Game-Banners/pub.jpg";
   import dash_mk from "$lib/assets/Game-Banners/tkn.jpg";
   import DashboardSideBarFooter from '$lib/components/DashboardSideBarFooter.svelte';
-  import { gamelist } from '$lib/features/games/list';
+  import {gamelist} from '$lib/features/games/list.svelte';
 </script>
 
 <div class="px-5 flex flex-row">
@@ -102,7 +102,7 @@
         image={game.banner}
         platform={game.platformIcon}
         category={game.gameType}
-        tag_color={game.tagColor}
+        tag_color={'text-discord'}
         title={game.name}
     />
 {/each}
