@@ -10,7 +10,6 @@
   import dash_football from "$lib/assets/dash_football.jpg"
   import dash_ff from "$lib/assets/dash_ff.jpg";
   import dash_mk from "$lib/assets/dash_mk.jpg";
-
   import MatchCard from '$lib/components/ui/MatchCard.svelte';
   import DashboardSideBarFooter from '$lib/components/DashboardSideBarFooter.svelte';
   import { ROUTES } from '$lib/config/routes';
@@ -82,7 +81,7 @@
 
     
 
-      <div class="main w-full mt-4  dashboard-aside--main">
+      <div class="main w-full mt-4  dashboard-aside--main pb-20">
 
          <div class="flex flex-row items-center justify-between flex-wrap">
 

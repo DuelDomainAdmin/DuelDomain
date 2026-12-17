@@ -1,5 +1,5 @@
 <script lang="ts">
-    export let link:string;
+    // export let link:string;
     export let image:string;
     export let platform:string;
     // export let duel_count:string;
@@ -8,7 +8,7 @@
     export let title:string;
 </script>
 
-  <a class="w-full" href="{link}">
+  <!-- <a class="w-full" href="{link}"> -->
     <div class="dashboard-game-card w-full rounded-md px-3 py-5 h-48 " style="background-image: url('{image}');">
 
                    
@@ -50,4 +50,4 @@
                     </div>
 
 </div>
-  </a>
+  <!-- </a> -->

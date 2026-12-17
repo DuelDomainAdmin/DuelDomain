@@ -96,14 +96,10 @@
 
         <div class="mt-5 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-4 w-full">
 
-            <PlatformGameCard link={'../'} image={dash_cod} platform={'fa-solid fa-mobile'}  category={'fps'} tag_color={'text-secondary'} title={'Call of Duty: Mobile'}/>
-              <PlatformGameCard link={'../'} image={dash_football} platform={'fa-solid fa-display'} category={'Sports sim'} tag_color={'text-green'} title={'Efootball'}/>
-          
-
-          
-              <PlatformGameCard link={'../'} image={dash_ff} platform={'fa-brands fa-playstation'} category={'Tactical shooter'} tag_color={'text-secondary'} title={'PUBG'}/>
-
-                <PlatformGameCard link={'../'} image={dash_mk} platform={'fa-solid fa-circle-nodes'} category={'Martial arts'} tag_color={'text-secondary'} title={'Tekken 8'}/>
+            <PlatformGameCard  image={dash_cod} platform={'fa-solid fa-mobile'}  category={'fps'} tag_color={'text-secondary'} title={'Call of Duty: Mobile'}/>
+            <PlatformGameCard  image={dash_football} platform={'fa-solid fa-display'} category={'Sports sim'} tag_color={'text-green'} title={'Efootball'}/>
+            <PlatformGameCard  image={dash_ff} platform={'fa-brands fa-playstation'} category={'Tactical shooter'} tag_color={'text-secondary'} title={'PUBG'}/>
+            <PlatformGameCard  image={dash_mk} platform={'fa-solid fa-circle-nodes'} category={'Martial arts'} tag_color={'text-secondary'} title={'Tekken 8'}/>
 
 
               </div>
@@ -111,12 +107,12 @@
 
        
 
-        <div class="flex flex-row items-center justify-end mt-10 mb-30 md:mb-5">
+        <!-- <div class="flex flex-row items-center justify-end mt-10 mb-30 md:mb-5">
            <button class="btn-secondary rounded-full text-xs px-2 py-2 flex flex-row items-center gap-1" title="Add Games">
             <i class="fa-solid fa-plus"></i>
           </button>
 
-        </div>
+        </div> -->
 
         
       

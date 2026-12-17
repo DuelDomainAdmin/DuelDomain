@@ -13,8 +13,9 @@
   import DashBoardReward from '$lib/components/ui/DashBoardReward.svelte';
   import DashBoardMobileNavBar from '$lib/components/DashBoardMobileNavBar.svelte';
   import DashboardSideBarFooter from '$lib/components/DashboardSideBarFooter.svelte';
+  import DisclaimerPopup from '$lib/components/DisclaimerPopup.svelte';
 </script>
-
+<DisclaimerPopup/>
 <div class="px-5 flex flex-row">
 
   <div class="w-1/6 hidden xl:flex flex-col justify-between dashboard-navbar sticky top-0 h-screen">
@@ -64,7 +65,7 @@
 
     <div class="flex flex-row gap-2 mt-4">
 
-      <div class="main w-full xl:w-4/5 xl:px-3 dashboard-aside--main pb-10">
+      <div class="main w-full xl:w-4/5 xl:px-3 dashboard-aside--main pb-28">
         <DashboardCard/>
 
         <div class="server-stats-mobile xl:hidden flex flex-row gap-3 mt-5 justify-center items-center">
@@ -94,13 +95,13 @@
 
           <div class="dashboard-games mt-1">
             <div class="flex flex-row gap-2 items-center ">
-              <DashboardGameCard link={'../'} image={dash_cod} platform={'fa-solid fa-mobile'}  category={'FPS'} tag_color={'text-secondary'} title={'Call of Duty: Mobile'}/>
-              <DashboardGameCard link={'../'} image={dash_efc} platform={'fa-solid fa-mobile'}  category={'Football Sim'} tag_color={'text-green'} title={'Efootball Mobile'}/>
+              <DashboardGameCard  image={dash_cod} platform={'fa-solid fa-mobile'}  category={'FPS'} tag_color={'text-secondary'} title={'Call of Duty: Mobile'}/>
+              <DashboardGameCard  image={dash_efc} platform={'fa-solid fa-mobile'}  category={'Football Sim'} tag_color={'text-green'} title={'Efootball Mobile'}/>
             </div>
 
             <div class="flex flex-row gap-2 items-center mt-5">
-              <DashboardGameCard link={'../'} image={dash_pub} platform={'fa-solid fa-mobile'}  category={'tactical Shooter'} tag_color={'text-secondary'} title={'PUBG Mobile'}/>
-              <DashboardGameCard link={'../'} image={dash_tkn} platform={'fa-solid fa-circle-nodes'}  category={'Martial Arts'} tag_color={'text-secondary'} title={'Tekken 8'}/>
+              <DashboardGameCard  image={dash_pub} platform={'fa-solid fa-mobile'}  category={'tactical Shooter'} tag_color={'text-secondary'} title={'PUBG Mobile'}/>
+              <DashboardGameCard  image={dash_tkn} platform={'fa-solid fa-circle-nodes'}  category={'Martial Arts'} tag_color={'text-secondary'} title={'Tekken 8'}/>
             </div>
           </div>
 

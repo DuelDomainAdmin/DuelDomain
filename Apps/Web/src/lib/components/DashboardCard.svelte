@@ -8,8 +8,12 @@
 
                 
 
-                <div class="">
-                    <div class="text-xs ">Connected</div>
+        <div class="">
+         {#if user.id}
+            <div class="text-xs ">Connected</div>
+            {:else}
+            <div class="text-xs ">Guest</div>
+            {/if}
 
           <span class="text-2xl font-bold mt-5">
             
