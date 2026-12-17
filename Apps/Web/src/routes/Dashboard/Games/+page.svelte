@@ -12,6 +12,7 @@
   import dash_ff from "$lib/assets/Game-Banners/pub.jpg";
   import dash_mk from "$lib/assets/Game-Banners/tkn.jpg";
   import DashboardSideBarFooter from '$lib/components/DashboardSideBarFooter.svelte';
+  import { gamelist } from '$lib/features/games/list';
 </script>
 
 <div class="px-5 flex flex-row">
@@ -96,10 +97,15 @@
 
         <div class="mt-5 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-4 w-full">
 
-            <PlatformGameCard  image={dash_cod} platform={'fa-solid fa-mobile'}  category={'fps'} tag_color={'text-secondary'} title={'Call of Duty: Mobile'}/>
-            <PlatformGameCard  image={dash_football} platform={'fa-solid fa-display'} category={'Sports sim'} tag_color={'text-green'} title={'Efootball'}/>
-            <PlatformGameCard  image={dash_ff} platform={'fa-brands fa-playstation'} category={'Tactical shooter'} tag_color={'text-secondary'} title={'PUBG'}/>
-            <PlatformGameCard  image={dash_mk} platform={'fa-solid fa-circle-nodes'} category={'Martial arts'} tag_color={'text-secondary'} title={'Tekken 8'}/>
+    {#each gamelist.all as game (game.id)}
+    <PlatformGameCard
+        image={game.banner}
+        platform={game.platformIcon}
+        category={game.gameType}
+        tag_color={game.tagColor}
+        title={game.name}
+    />
+{/each}
 
 
               </div>

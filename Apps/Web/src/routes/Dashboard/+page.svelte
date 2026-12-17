@@ -14,6 +14,7 @@
   import DashBoardMobileNavBar from '$lib/components/DashBoardMobileNavBar.svelte';
   import DashboardSideBarFooter from '$lib/components/DashboardSideBarFooter.svelte';
   import DisclaimerPopup from '$lib/components/DisclaimerPopup.svelte';
+  import { gamelist } from '$lib/features/games/list';
 </script>
 <DisclaimerPopup/>
 <div class="px-5 flex flex-row">
@@ -95,13 +96,19 @@
 
           <div class="dashboard-games mt-1">
             <div class="flex flex-row gap-2 items-center ">
-              <DashboardGameCard  image={dash_cod} platform={'fa-solid fa-mobile'}  category={'FPS'} tag_color={'text-secondary'} title={'Call of Duty: Mobile'}/>
-              <DashboardGameCard  image={dash_efc} platform={'fa-solid fa-mobile'}  category={'Football Sim'} tag_color={'text-green'} title={'Efootball Mobile'}/>
-            </div>
-
-            <div class="flex flex-row gap-2 items-center mt-5">
-              <DashboardGameCard  image={dash_pub} platform={'fa-solid fa-mobile'}  category={'tactical Shooter'} tag_color={'text-secondary'} title={'PUBG Mobile'}/>
-              <DashboardGameCard  image={dash_tkn} platform={'fa-solid fa-circle-nodes'}  category={'Martial Arts'} tag_color={'text-secondary'} title={'Tekken 8'}/>
+                             {#each gamelist.limit(4) as game (game.id)}
+    <DashboardGameCard
+        image={game.banner}
+        platform={game.platformIcon}
+        category={game.gameType}
+        tag_color={game.tagColor}
+        title={game.name}
+    />
+{:else}
+    <p class="text-gray">
+        {gamelist.loading ? 'Loading games...' : (gamelist.error ?? 'No games yet.')}
+    </p>
+{/each}
             </div>
           </div>
 
