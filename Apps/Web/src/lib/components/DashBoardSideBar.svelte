@@ -10,9 +10,9 @@
         { name: 'Games',     icon: 'fa-solid fa-gamepad',      link: '../Dashboard/Games' },
         { name: 'Stake',     icon: 'fa-solid fa-wallet',       link: '../Dashboard/Stake' },
         { name: 'Matches',   icon: 'fa-solid fa-burst',        link: '../Dashboard/Matches' },
-        { name: 'Tournaments', icon: 'fa-solid fa-ranking-star', link: '../' },
-        { name: 'Challenges', icon: 'fa-solid fa-circle-nodes', link: '../' },
-        { name: 'Rankings',  icon: 'fa-regular fa-chess-king', link: '../' },
+        { name: 'Tournaments', icon: 'fa-solid fa-ranking-star', link: '../', disabled: true },
+        { name: 'Challenges', icon: 'fa-solid fa-circle-nodes', link: '../' , disabled:true},
+        { name: 'Rankings',  icon: 'fa-regular fa-chess-king', link: '../', disabled:true },
         { name: 'History',   icon: 'fa-solid fa-timeline',     link: '../' },
     ];
 
@@ -30,15 +30,16 @@
 
 <div>
     <ul class="list-style-none p-0 m-0">
-        {#each navItems as item, i}
-            <li class={i > 0 ? 'mt-2' : ''}>
-                <DashboardNavItem
-                    active={navitemActive(item, i)}
-                    link={item.link}
-                    icon={item.icon}
-                    name={item.name}
-                />
-            </li>
-        {/each}
+            {#each navItems as item, i}
+    <li class={i > 0 ? 'mt-2' : ''}>
+        <DashboardNavItem
+            active={navitemActive(item, i)}
+            link={item.link}
+            icon={item.icon}
+            name={item.name}
+            disabled={item.disabled}
+        />
+    </li>
+{/each}
     </ul>
 </div>

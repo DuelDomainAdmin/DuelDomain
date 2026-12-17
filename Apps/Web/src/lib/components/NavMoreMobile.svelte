@@ -49,13 +49,13 @@ async function signOut() {
 
 				<hr class="border-0 border-t border-gray-700/40 mt-2"/>
 
-				<a title="link" href="../" class="flex items-center gap-1 mt-2 text-xs">
+				<a title="link" href="../" class="flex items-center gap-1 mt-2 text-x opacity-40 cursor-not-allowed pointer-events-nones">
 				     <i class="fa-solid fa-ranking-star"></i>
 					<span>Tournaments</span>
 					
 				</a>
 
-				<a title="link" href="../" class="flex items-center gap-1 mt-3 text-xs">
+				<a title="link" href="../" class="flex items-center gap-1 mt-3 text-xs opacity-40 cursor-not-allowed pointer-events-none">
 				     
 				    <i class="fa-solid fa-circle-nodes"></i>
 					<span class="text-xs">Challenges</span>
@@ -65,7 +65,7 @@ async function signOut() {
 				</a>
 
 
-				<a title="link" href="../" class="flex items-center gap-1 mt-3 text-xs">
+				<a title="link" href="../" class="flex items-center gap-1 mt-3 text-xs opacity-40 cursor-not-allowed pointer-events-none">
 				     
 				    <i class="fa-regular fa-chess-king"></i>
 					<span >Rankings</span>
