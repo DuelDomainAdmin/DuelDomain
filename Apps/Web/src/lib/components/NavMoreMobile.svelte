@@ -74,7 +74,7 @@ async function signOut() {
 					
 				</a>
 
-			 <a title="link" href="../" class="flex items-center gap-1 mt-3 text-xs">
+			 <a title="link" href={ROUTES.History} class="flex items-center gap-1 mt-3 text-xs">
 				     
 				    <i class="fa-solid fa-timeline"></i>
 					<span>History</span>

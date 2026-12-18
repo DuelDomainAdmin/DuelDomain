@@ -22,4 +22,5 @@ export const ROUTES = {
     privateprofile:'/Dashboard/Profile',
     publicprofile:'/Profile',
     claim:'/Dashboard/Claim',
+    History:'/Dashboard/History'
 } as const;

@@ -3,7 +3,8 @@ export const PROTECTED_ROUTES: string[] = [
     ROUTES.selectAvatar,
     ROUTES.addDuels,
     ROUTES.privateprofile,
-    ROUTES.claim
+    ROUTES.claim,
+    ROUTES.History
 ];
 
 function normalize(pathname: string): string {

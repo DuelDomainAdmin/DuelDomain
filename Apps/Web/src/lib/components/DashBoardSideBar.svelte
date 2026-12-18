@@ -13,7 +13,7 @@
         { name: 'Tournaments', icon: 'fa-solid fa-ranking-star', link: '../', disabled: true },
         { name: 'Challenges', icon: 'fa-solid fa-circle-nodes', link: '../' , disabled:true},
         { name: 'Rankings',  icon: 'fa-regular fa-chess-king', link: '../', disabled:true },
-        { name: 'History',   icon: 'fa-solid fa-timeline',     link: '../' },
+        { name: 'History',   icon: 'fa-solid fa-timeline',     link: '../Dashboard/History' },
     ];
 
     function navitemActive(item: { name: string }, index: number): boolean {
