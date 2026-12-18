@@ -21,4 +21,5 @@ export const ROUTES = {
     matches: '/Dashboard/Matches',
     privateprofile:'/Dashboard/Profile',
     publicprofile:'/Profile',
+    claim:'/Dashboard/Claim',
 } as const;

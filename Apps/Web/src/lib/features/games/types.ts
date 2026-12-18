@@ -23,6 +23,7 @@ export interface Game {
     id: string;
     name: string;
     platform: string;
+    platformIcon: string;
     banner: string;
     gameType: string;
     matchDescription: string;

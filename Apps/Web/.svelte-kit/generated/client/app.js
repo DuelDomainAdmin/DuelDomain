@@ -27,7 +27,8 @@ export const nodes = [
 	() => import('./nodes/21'),
 	() => import('./nodes/22'),
 	() => import('./nodes/23'),
-	() => import('./nodes/24')
+	() => import('./nodes/24'),
+	() => import('./nodes/25')
 ];
 
 export const server_loads = [0,2];
@@ -44,17 +45,18 @@ export const dictionary = {
 		"/Change-Password": [~11],
 		"/Dashboard": [12],
 		"/Dashboard/Add-Duels": [13],
-		"/Dashboard/Games": [14],
-		"/Dashboard/Matches": [15],
-		"/Dashboard/Profile": [16],
-		"/Dashboard/Stake": [17],
-		"/Forgot-Password": [~18],
-		"/Forgot-Password/Verify": [~19],
-		"/Profile": [20],
-		"/Select-Avatar": [~21],
-		"/Sign-In": [~22],
-		"/Sign-Up": [~23],
-		"/Sign-Up/Verify": [~24]
+		"/Dashboard/Claim": [14],
+		"/Dashboard/Games": [15],
+		"/Dashboard/Matches": [16],
+		"/Dashboard/Profile": [17],
+		"/Dashboard/Stake": [18],
+		"/Forgot-Password": [~19],
+		"/Forgot-Password/Verify": [~20],
+		"/Profile": [21],
+		"/Select-Avatar": [~22],
+		"/Sign-In": [~23],
+		"/Sign-Up": [~24],
+		"/Sign-Up/Verify": [~25]
 	};
 
 export const hooks = {
