@@ -1,14 +1,20 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import * as Dialog from "$lib/components/ui/dialog";
-  
+
+  const STORAGE_KEY = 'dd_disclaimer_seen';
+
   let open = false;
-  
+
   onMount(() => {
-    
-    setTimeout(() => {
+    if (sessionStorage.getItem(STORAGE_KEY)) return;
+
+    const timer = setTimeout(() => {
       open = true;
+      sessionStorage.setItem(STORAGE_KEY, 'true');
     }, 3000);
+
+    return () => clearTimeout(timer);
   });
 </script>
 

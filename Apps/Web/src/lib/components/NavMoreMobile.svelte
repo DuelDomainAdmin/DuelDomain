@@ -74,7 +74,7 @@ async function signOut() {
 					
 				</a>
 
-			 <a title="link" href={ROUTES.History} class="flex items-center gap-1 mt-3 text-xs">
+			 <a title="link" href={ROUTES.history} class="flex items-center gap-1 mt-3 text-xs">
 				     
 				    <i class="fa-solid fa-timeline"></i>
 					<span>History</span>
@@ -85,7 +85,7 @@ async function signOut() {
 
 				<hr class="border-0 border-t border-gray-700/40 mt-2"/>
 
-				 <a title="link" href="../" class="flex items-center gap-1 mt-2 text-xs">
+				 <a title="link" href={ROUTES.about} class="flex items-center gap-1 mt-2 text-xs">
 				     
 				    <i class="ph ph-circles-three"></i>
 					<span>About</span>
@@ -95,7 +95,7 @@ async function signOut() {
 				</a>
 
 
-				<a title="link" href="../" class="flex items-center gap-1 mt-3 text-xs">
+				<a title="link" href={ROUTES.help} class="flex items-center gap-1 mt-3 text-xs">
 				     
 				    <i class="ph ph-info"></i>
 					<span>Help</span>
@@ -107,7 +107,7 @@ async function signOut() {
 
 				<hr class="border-0 border-t border-gray-700/40 mt-2"/>
 
-				 <a title="link" href="../" class="flex items-center gap-1 mt-2 text-xs">
+				 <a title="link" href={ROUTES.terms} class="flex items-center gap-1 mt-2 text-xs">
 				     
 				     <i class="ph ph-file"></i>
 					<span>Terms</span>
@@ -117,7 +117,7 @@ async function signOut() {
 				</a>
 
 
-				<a title="link" href="../" class="flex items-center gap-1 mt-3 text-xs">
+				<a title="link" href={ROUTES.policy} class="flex items-center gap-1 mt-3 text-xs">
 				     
 				    <i class="ph ph-scales"></i>
 					<span>Policy</span>
@@ -129,7 +129,7 @@ async function signOut() {
 
 				<hr class="border-0 border-t border-gray-700/40 mt-2"/>
 
-				 <a title="link" href="../" class="flex items-center gap-1 mt-2 text-xs">
+				 <a title="link" href={ROUTES.support} class="flex items-center gap-1 mt-2 text-xs">
 				     
 				    <i class="ph ph-headset"></i>
 					<span>Support</span>
@@ -139,7 +139,7 @@ async function signOut() {
 				</a>
 
 
-				<a title="link" href="../" class="flex items-center gap-1 mt-3 text-xs">
+				<a title="link" href={ROUTES.tickets} class="flex items-center gap-1 mt-3 text-xs">
 				     
 				    <i class="ph ph-ticket"></i>
 					<span>Tickets</span>

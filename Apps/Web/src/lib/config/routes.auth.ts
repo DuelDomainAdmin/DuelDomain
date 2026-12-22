@@ -4,7 +4,8 @@ export const PROTECTED_ROUTES: string[] = [
     ROUTES.addDuels,
     ROUTES.privateprofile,
     ROUTES.claim,
-    ROUTES.History
+    ROUTES.history,
+    ROUTES.tickets,
 ];
 
 function normalize(pathname: string): string {

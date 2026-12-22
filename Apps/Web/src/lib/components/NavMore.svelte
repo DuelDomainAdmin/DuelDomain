@@ -27,31 +27,30 @@ async function signOut() {
 	<DropdownMenu.Content class="bg-black  text-white border border-gray-700" align="start" portalProps={{}}>
 		<DropdownMenu.Group>
 			<DropdownMenu.Item inset={false} class="">
-				<a href={ROUTES.privateprofile}>profile</a>
+				<a href={ROUTES.privateprofile}>Profile</a>
 				
 			</DropdownMenu.Item>
 			<DropdownMenu.Item inset={false} class="">
-				About
+				<a href={ROUTES.about}>About</a>
 				
 			</DropdownMenu.Item>
 			<DropdownMenu.Item inset={false} class="">
-				Help
+				<a href={ROUTES.help}>Help</a>
 				
 			</DropdownMenu.Item>
 		</DropdownMenu.Group>
 		<hr class="border-0 border-t border-gray-700/40" />
 		<DropdownMenu.Group>
 			<DropdownMenu.Item inset={false} class="">
-				Terms
+				<a href={ROUTES.terms}>Terms</a>
 			</DropdownMenu.Item>
 			<DropdownMenu.Item inset={false} class="">
-				Policy
-				
+				<a href={ROUTES.policy}>Policy</a>
 			</DropdownMenu.Item>
 		</DropdownMenu.Group>
 		<DropdownMenu.Group>
-			<DropdownMenu.Item inset={false} class="">Support</DropdownMenu.Item>
-			<DropdownMenu.Item inset={false} class="">Tickets</DropdownMenu.Item>
+			<DropdownMenu.Item inset={false} class=""><a href={ROUTES.support}>Support</a></DropdownMenu.Item>
+			<DropdownMenu.Item inset={false} class=""><a href={ROUTES.tickets}>Tickets</a></DropdownMenu.Item>
 			<DropdownMenu.Item inset={false} class="">Discord
 				<DropdownMenu.Shortcut class=""><i class="ph ph-discord-logo py-1 text-discord"></i></DropdownMenu.Shortcut>
 			</DropdownMenu.Item>

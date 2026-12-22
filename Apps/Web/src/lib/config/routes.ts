@@ -22,5 +22,11 @@ export const ROUTES = {
     privateprofile:'/Dashboard/Profile',
     publicprofile:'/Profile',
     claim:'/Dashboard/Claim',
-    History:'/Dashboard/History'
+    history:'/Dashboard/History',
+    support:'/Support',
+    about:'/About',
+    help:'/Help',
+    terms:'/Terms',
+    policy:'/Policy',
+    tickets:'/Tickets',
 } as const;
