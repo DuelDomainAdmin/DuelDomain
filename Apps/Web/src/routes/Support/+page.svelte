@@ -1,6 +1,5 @@
 <script lang="ts">
     import glass_blob from '$lib/assets/glass_blob.png';
-    import blob from '$lib/assets/blob.png';
 </script>
 
 
